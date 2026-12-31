@@ -16,7 +16,7 @@ Use the largest individual fiber provider percentage listed for each place. Prov
 
 The [frozen table](votes.csv) lists Spectrum in 16 places (10 Ohio, six Maine), ranging from 33% in Brownfield to 95.5% in Wells. Eliot lists Xfinity at 0.9%. Pataskala changes from 95.4% to 46% between the two fiber measures and Hubbard from 88.4% to 59%. The alternative cable figures there are 100% and 99%. The difference also runs the other way, including Defiance at 67.8% versus 99% fiber. The table lacks a provider-by-location technology match. These comparisons cannot identify HFC misclassification or establish what technology Xfinity used in Eliot.
 
-For replication with direct [FCC BDC technology codes](https://help.bdc.fcc.gov/hc/en-us/articles/5290793888795-Fixed-Technology-Codes), match the same release, voting boundaries, residential locations and provider identifiers. Separate code 40 (coaxial cable or HFC) from code 50 (fiber to the premises). Compare both largest-provider reach and deduplicated any-provider coverage before attributing the rank reversal to a technology label.
+The [June 2026 FCC BDC replication](fcc-bdc/README.md) compares codes 40 and 50 across all 19 places using Esri's public block summaries and provider records. It uses all reported serviceable locations and 2020 boundaries. See the [full comparison](fcc-bdc/results.md) for the effect of the technology definition and pre-vote sensitivity checks.
 
 | Community | Main listing | Alternative |
 | --- | --- | --- |
