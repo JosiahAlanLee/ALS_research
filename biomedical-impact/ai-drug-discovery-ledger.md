@@ -4,6 +4,8 @@
 
 **[Browse all matching active ALS drug and biological trials](active-als-trials.md)** · [Search criteria and weekly checks](registry.md)
 
+[Who pays to test AI-ranked generics?](als-generic-economics.md) Compare patent incentives, NIH funding, reimbursement and sponsor economics.
+
 The 2026-12-29 registry snapshot includes **68 active studies**, of which 60 list treatment as their primary purpose. It also lists 30 planned studies separately. Twelve active records have status verification dates over a year old, including FB1006. The registry count retains these records so readers can check the source.
 
 Two active studies have posted results. See [metformin in C9orf72 ALS/FTD](https://clinicaltrials.gov/study/NCT04220021?tab=results) and [autologous mesenchymal stromal cells](https://clinicaltrials.gov/study/NCT03268603?tab=results). Posting results does not establish benefit.

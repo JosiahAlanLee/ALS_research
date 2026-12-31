@@ -1,0 +1,9 @@
+scenario,cost,grant,success,annual_years,share,wait,years,rate,required_usd_per_sponsor_patient_year
+illustration,10000000,0,0.25,2000,0.1,3,5,0.08,63100.6
+lower share,10000000,0,0.25,2000,0.02,3,5,0.08,315503.0
+higher share,10000000,0,0.25,2000,0.5,3,5,0.08,12620.12
+half volume,10000000,0,0.25,1000,0.1,3,5,0.08,126201.2
+lower probability,10000000,0,0.1,2000,0.1,3,5,0.08,157751.5
+two more years,10000000,0,0.25,2000,0.1,5,5,0.08,73600.54
+partial grant,10000000,8000000,0.25,2000,0.1,3,5,0.08,12620.12
+partial grant and higher share,10000000,8000000,0.25,2000,0.5,3,5,0.08,2524.02
