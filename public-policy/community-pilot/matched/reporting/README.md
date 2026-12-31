@@ -1,6 +1,6 @@
 # Who has to report what, and who can act?
 
-31 December 2026 · [Previous finance audit](../finance/README.md) · [Planning and influence study](../influence.md)
+31 December 2026 · [California and San Francisco](../california/README.md) · [Previous finance audit](../finance/README.md) · [Planning and influence study](../influence.md)
 
 **The strongest funding finding is a reciprocal pair of grants between two related nonprofits.** Both filings agree. Neither entity is Berkeley’s Lighthaven operator. In the federal PAC sample, seven apparent payments back to contributors are matching entries for donated services. We found no verified route returning election money to a San Francisco charity or evidence that the grants changed an enforcement decision.
 
