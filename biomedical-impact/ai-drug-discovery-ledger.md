@@ -2,21 +2,59 @@
 
 [Repository overview](../README.md) · Evidence reviewed 2026-12-31 · Selected public records
 
-**How far have AI-assisted leads progressed in amyotrophic lateral sclerosis (ALS)?** Of the three studies below, one ranked existing medicines, one reported a signal in cells, and one reached an ALS trial that missed its primary efficacy endpoint. None of these records establishes a clinical benefit for people with ALS. This small selection cannot estimate a success rate.
+**What has reached people with ALS?** FB1006 and VRG50635 both reached human studies after AI-assisted target selection. FB1006 enrollment was reported complete, but no outcome table was posted. VRG50635 was terminated. For prosetin, the documented AI role was a planned analysis of trial data. These records do not establish clinical benefit from an AI-discovered ALS drug.
 
-## Candidate evidence
+[Trial register](#trial-register) · [AI contributions and results](#ai-contributions-and-results) · [Funding](#funding-and-research-infrastructure) · [Regulatory decisions](#us-regulatory-milestones)
+
+## Trial register
+
+**Three recently updated records list recruitment.** Three others list ongoing studies closed to recruitment. The last two rows need special care because the registry and company accounts differ. This is a selected sample, not a trial matching service. Check individual sites for availability.
+
+Dates are the last updates **posted on ClinicalTrials.gov**. “Results” means structured registry results. Conference reports and company releases can appear separately. The first six studies provide clinical context, with an AI analysis planned for PRO-101. No AI discovery credit is assigned to those six.
+
+| Study and phase | Registry status | Updated | Results | Endpoint or latest evidence |
+| --- | --- | --- | --- | --- |
+| CT-001 · BIIB147 · [NCT07855211](https://clinicaltrials.gov/study/NCT07855211) · 1/2 | Recruiting | 2026-12-21 | No | Safety monitoring includes adverse events in adults with ALS. |
+| CT-002 · LY4256984 · [NCT07571174](https://clinicaltrials.gov/study/NCT07571174) · 1 | Recruiting | 2026-12-04 | No | Sporadic ALS substudy tracking serious adverse events. Count this substudy separately from its master protocol. |
+| CT-003 · ALT001 · [NCT07833618](https://clinicaltrials.gov/study/NCT07833618) · 2 | Recruiting | 2026-11-24 | No | Change in the revised ALS Functional Rating Scale (ALSFRS-R), a measure of everyday function. |
+| CT-004 · Tofersen (ATLAS) · [NCT04856982](https://clinicaltrials.gov/study/NCT04856982) · 3 | Active, not recruiting | 2026-12-09 | No | Time to clinically manifest ALS in presymptomatic SOD1 variant carriers. REG-001 below concerns a different population. |
+| CT-005 · Metformin · [NCT04220021](https://clinicaltrials.gov/study/NCT04220021) · 2 | Active, not recruiting | 2026-08-20 | Yes | C9orf72 ALS/FTD. Registry results first posted 2025-12-02. See the 24-week outcomes below. |
+| CT-006 · Prosetin (PRO-101) · [NCT05279755](https://clinicaltrials.gov/study/NCT05279755) · 1 | Active, not recruiting | 2026-04-27 | No | Safety and tolerability. Sponsor follow-up in October 2026 is newer than this record. |
+| ALS-006 · FB1006 · [NCT05923905](https://clinicaltrials.gov/study/NCT05923905) · 4 | Recruiting | 2023-11-22 | No | **Stale.** Enrollment subsequently reported complete. Primary measure is disability on the ROADS scale. Excluded from the recruiting count. |
+| ALS-003 · VRG50635 · [NCT06215755](https://clinicaltrials.gov/study/NCT06215755) · 1 | Terminated | 2025-12-15 | No | Registry lists safety as primary and plasma neurofilament light chain (NfL) as secondary. See the conference results below. |
+
+### CT-005 · How to read posted results during follow-up
+
+The [metformin results tables](https://clinicaltrials.gov/study/NCT04220021?tab=results) report zero participants with **unexpected** treatment-emergent adverse events through 24 weeks in each reported group (0/23 and 0/41). Do not add the denominators or extend that finding to all adverse events. The repeat-associated non-AUG protein analysis reported a median decline among 17 participants with data. A biomarker change alone cannot establish slower functional decline.
+
+## AI contributions and results
+
+### ALS-006 · FB1006 and an outdated recruitment label
+
+[Insilico Medicine’s 2024-02-27 announcement](https://www.news-medical.net/news/20240227/FB1006-AI-discovered-drug-advances-to-clinical-trials-for-ALS-treatment.aspx) credits PandaOmics with identifying potential targets for repurposing and reports that 4B Technologies finished enrolling 64 participants. The registry still describes 64 as an estimate. Neither enrollment nor the registry’s Phase 4 designation establishes an ALS approval or a favorable disability outcome. Look next for a dated ROADS comparison.
+
+### ALS-007 · BEN-34712 remains a preclinical entry
+
+[BenevolentAI attributes target selection](https://www.linkedin.com/posts/benevolentai_novel-als-asset-validates-r2e-models-target-activity-7381312672652492800-wQtB) to its R2E model. The company’s [2023-06-05 report](https://benevolent.com/investors/announcements/2023-06-05-benevolentai-progresses-ben-34712-for-the-potential-treatmen/) describes neuroprotection in patient-derived cell models and plans for studies supporting an IND application. The cited evidence leaves human testing and IND clearance unverified.
+
+### CT-006 · Prosetin and AI-assisted trial analysis
+
+On [2024-09-26, ProJenX and Unlearn](https://projenx.com/projenx-and-unlearn-announce-partnership-to-augment-als-clinical-trial-pro-101-with-digital-twin-model/) announced plans to model how participants might have progressed on placebo. The [2026-06-16 interim report](https://projenx.com/projenx-announces-a-development-update-for-prosetin-a-first-in-class-cns-penetrant-map4k-inhibitor/) describes 41 ALS participants in the multidose portion and no serious adverse events attributed to prosetin to that point. The [2026-10-27 update](https://projenx.com/projenx-to-present-data-update-for-the-prosetin-development-program-at-the-2026-neals-annual-meeting/) reported target engagement and continued tolerability. Neither provides a digital-twin estimate of clinical benefit. The registry’s projected October completion date has passed, so the actual end date needs confirmation.
+
+### Earlier candidate evidence
 
 | ID | Milestone and date | What AI contributed | What was measured |
 | --- | --- | --- | --- |
 | ALS-001 | Drug repurposing · online 2025-07-31 | Dogra and colleagues used machine learning to rank existing drugs against ALS-associated proteins. | Risperidone ranked highest in the [computational study](https://pubmed.ncbi.nlm.nih.gov/40745959/). The comparison used model scores and molecular docking estimates. Patient outcomes were outside its scope. |
 | ALS-002 | Gefitinib · preprint v1 posted 2025-03-10 | A knowledge graph built from literature and biological data suggested an existing cancer drug for further study. | Authors reported improved motor neuron survival and fewer cleaved TDP-43 fragments in a cell model. The [version reviewed](https://www.biorxiv.org/content/10.1101/2025.03.06.641147v1) is a preprint. Cell survival cannot establish survival benefit in people. |
-| ALS-003 | VRG50635 · Phase 1b completed late 2025, according to the sponsor | Verge used CONVERGE to prioritize the target PIKfyve using patient and control tissue data. | The sponsor reports that the trial missed its primary efficacy endpoint and that it stopped development in ALS. See [trial registration NCT06215755](https://clinicaltrials.gov/study/NCT06215755) and [Verge’s account of the results](https://www.vergelabs.blog/p/what-we-learned-from-the-trial-of). |
+| ALS-003 | VRG50635 · Phase 1b ALS cohort | Verge used CONVERGE to prioritize PIKfyve using patient and control tissue data. | Plasma NfL rose and clinical decline persisted. See the evidence below. |
 
-### Why ALS-003 matters
+### ALS-003 · Reconciling the VRG50635 reports
 
-Verge describes a 54-person study. The [2026 American Academy of Neurology abstract](https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-003396.html) reports that 50 participants began treatment. The open-label study compared clinical changes with a pretreatment period and found no sustained clinical change.
-
-Verge reported evidence that the drug affected its intended pathway. The expected reduction in **plasma neurofilament light chain (NfL)** did not follow. The sponsor also described a downward trend in cerebrospinal fluid NfL. That observation concerns a different sample and leaves the negative primary result unchanged. Keep the registry and sponsor account separate when checking for posted results or a peer-reviewed analysis.
+- **Registry.** The study record above lists 54 enrolled, a study end date of 2025-07-07 and termination by the sponsor due to insufficient risk-benefit data. The registry classifies plasma NfL as a secondary outcome.
+- **Conference findings.** The [2026 American Academy of Neurology abstract](https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-003396.html) reports that 50 began treatment and eight experienced serious adverse events related to treatment. Plasma NfL increased. ALSFRS-R worsened at comparable rates before and during treatment in this open-label study.
+- **Digital measures.** A [2026-04-14 analysis of speech measures](https://pubmed.ncbi.nlm.nih.gov/41981045/) found that changes in speech could precede changes on the ALSFRS-R. This evaluates how to measure progression and does not demonstrate a drug effect.
+- **Sponsor interpretation.** [Verge’s retrospective](https://www.vergelabs.blog/p/what-we-learned-from-the-trial-of) describes completing the trial in late 2025 and calls the planned reduction in plasma NfL its primary efficacy objective. The sponsor reported a downward trend in cerebrospinal fluid NfL, a separate measurement. It stopped the ALS program. The register above retains the formal termination status and endpoint hierarchy.
 
 ## Funding and research infrastructure
 
@@ -33,11 +71,13 @@ Verge reported evidence that the drug affected its intended pathway. The expecte
 
 ## Did compute access change the timeline?
 
-For ALS-001 through ALS-005, the reviewed sources do not quantify a delay attributable to a compute cap or power constraint. **Unknown** leaves open both the presence and the size of any effect.
+For ALS-001 through ALS-007, the reviewed sources do not quantify a delay attributable to a compute cap or power constraint. **Unknown** leaves open both the presence and the size of any effect.
 
 For a new claim, link the [applicable policy text](../legislation/state-compute-caps.md) or [power constraint](../energy-and-grid/nuclear-and-datacenters.md), identify the affected project and workload, and record the planned and observed dates. Check whether funding, dataset access or clinical recruitment also changed. Keep modeled delays separate from observed delays.
 
 ## Updating the ledger
+
+From the repository root, run `python3 biomedical-impact/check-trials.py` with internet access. The [read-only checker](check-trials.py) compares trial IDs, registry status, last update and results availability against the ClinicalTrials.gov API. A discrepancy or request failure returns a nonzero exit code. Review phase, outcome definitions, actual site availability and new publications manually. A matching record can still be stale.
 
 1. Assign the next unused ID to each new project. Append dated follow-ups under the same ID so earlier evidence, including negative outcomes, remains visible.
 2. Link the specific paper version, registry, regulator decision or sponsor statement. Label the date as an event, publication or announcement. Record the review date separately.
