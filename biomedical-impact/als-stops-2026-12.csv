@@ -1,0 +1,72 @@
+nct_id,geography,status,purpose,verified,category,reason_summary,source
+NCT00231140,other-country,TERMINATED,TREATMENT,2007-01,,,https://clinicaltrials.gov/study/NCT00231140
+NCT00561366,US-listed,WITHDRAWN,TREATMENT,2012-02,other,program halted,https://clinicaltrials.gov/study/NCT00561366
+NCT00690118,other-country,TERMINATED,TREATMENT,2015-05,,,https://clinicaltrials.gov/study/NCT00690118
+NCT00818389,US-listed,TERMINATED,TREATMENT,2011-03,outcome,interim futility,https://clinicaltrials.gov/study/NCT00818389
+NCT00982150,unlocated,TERMINATED,TREATMENT,2013-08,,,https://clinicaltrials.gov/study/NCT00982150
+NCT01082653,US-listed,SUSPENDED,DIAGNOSTIC,2013-09,funding,funds unavailable,https://clinicaltrials.gov/study/NCT01082653
+NCT01384162,other-country,TERMINATED,TREATMENT,2016-01,,,https://clinicaltrials.gov/study/NCT01384162
+NCT01565395,US-listed,WITHDRAWN,TREATMENT,2017-02,recruitment,ALS arm recruitment failed,https://clinicaltrials.gov/study/NCT01565395
+NCT01622088,US-listed,TERMINATED,TREATMENT,2022-04,outcome,earlier trial missed primary endpoint,https://clinicaltrials.gov/study/NCT01622088
+NCT01759784,other-country,WITHDRAWN,TREATMENT,2012-05,,,https://clinicaltrials.gov/study/NCT01759784
+NCT01872182,other-country,TERMINATED,TREATMENT,2016-10,,,https://clinicaltrials.gov/study/NCT01872182
+NCT01984814,other-country,WITHDRAWN,TREATMENT,2018-10,,,https://clinicaltrials.gov/study/NCT01984814
+NCT01999803,other-country,TERMINATED,TREATMENT,2016-01,,,https://clinicaltrials.gov/study/NCT01999803
+NCT02116634,other-country,WITHDRAWN,TREATMENT,2016-01,,,https://clinicaltrials.gov/study/NCT02116634
+NCT02242071,other-country,WITHDRAWN,TREATMENT,2018-10,,,https://clinicaltrials.gov/study/NCT02242071
+NCT02269436,other-country,TERMINATED,TREATMENT,2016-01,,,https://clinicaltrials.gov/study/NCT02269436
+NCT02405403,other-country,WITHDRAWN,DIAGNOSTIC,2017-05,,,https://clinicaltrials.gov/study/NCT02405403
+NCT02588807,other-country,WITHDRAWN,TREATMENT,2022-08,,,https://clinicaltrials.gov/study/NCT02588807
+NCT02988297,unlocated,WITHDRAWN,TREATMENT,2026-04,,,https://clinicaltrials.gov/study/NCT02988297
+NCT03020797,US-listed,TERMINATED,TREATMENT,2023-05,recruitment,underenrollment and early exits with progression,https://clinicaltrials.gov/study/NCT03020797
+NCT03068754,US-listed,TERMINATED,TREATMENT,2020-09,other,monitoring board recommendation without details,https://clinicaltrials.gov/study/NCT03068754
+NCT03196375,US-listed,TERMINATED,TREATMENT,2018-08,other,sponsor cited without detail,https://clinicaltrials.gov/study/NCT03196375
+NCT03334786,US-listed,TERMINATED,TREATMENT,2018-04,other,formulation discontinued,https://clinicaltrials.gov/study/NCT03334786
+NCT03338114,US-listed,WITHDRAWN,TREATMENT,2017-11,other,sponsor decision,https://clinicaltrials.gov/study/NCT03338114
+NCT03377309,other-country,TERMINATED,TREATMENT,2021-08,,,https://clinicaltrials.gov/study/NCT03377309
+NCT03457753,US-listed,WITHDRAWN,OTHER,2019-05,other,change of plan,https://clinicaltrials.gov/study/NCT03457753
+NCT03474263,other-country,WITHDRAWN,TREATMENT,2020-06,,,https://clinicaltrials.gov/study/NCT03474263
+NCT03508453,other-country,WITHDRAWN,TREATMENT,2021-02,,,https://clinicaltrials.gov/study/NCT03508453
+NCT03580616,US-listed,TERMINATED,TREATMENT,2025-04,other,ethics board cited persistent noncompliance,https://clinicaltrials.gov/study/NCT03580616
+NCT03613571,other-country,TERMINATED,TREATMENT,2023-06,,,https://clinicaltrials.gov/study/NCT03613571
+NCT03652805,other-country,SUSPENDED,TREATMENT,2025-01,,,https://clinicaltrials.gov/study/NCT03652805
+NCT03679975,US-listed,TERMINATED,OTHER,2020-08,other,requirement ended,https://clinicaltrials.gov/study/NCT03679975
+NCT03705390,other-country,TERMINATED,TREATMENT,2024-07,,,https://clinicaltrials.gov/study/NCT03705390
+NCT03755167,other-country,SUSPENDED,TREATMENT,2025-01,,,https://clinicaltrials.gov/study/NCT03755167
+NCT03757351,US-listed,TERMINATED,TREATMENT,2025-09,other,development strategy changed,https://clinicaltrials.gov/study/NCT03757351
+NCT03836716,US-listed,TERMINATED,TREATMENT,2023-08,outcome,linked study missed endpoints,https://clinicaltrials.gov/study/NCT03836716
+NCT03843710,US-listed,WITHDRAWN,TREATMENT,2023-03,other,execution ended,https://clinicaltrials.gov/study/NCT03843710
+NCT03948178,US-listed,TERMINATED,TREATMENT,2023-02,outcome,parent trial lacked efficacy,https://clinicaltrials.gov/study/NCT03948178
+NCT04066244,US-listed,TERMINATED,TREATMENT,2025-10,other,benefit-risk review,https://clinicaltrials.gov/study/NCT04066244
+NCT04248465,US-listed,TERMINATED,TREATMENT,2022-12,outcome,insufficient efficacy,https://clinicaltrials.gov/study/NCT04248465
+NCT04288856,US-listed,TERMINATED,TREATMENT,2023-04,outcome,randomized study showed no benefit,https://clinicaltrials.gov/study/NCT04288856
+NCT04326283,other-country,TERMINATED,TREATMENT,2023-05,,,https://clinicaltrials.gov/study/NCT04326283
+NCT04428775,US-listed,TERMINATED,BASIC_SCIENCE,2021-06,recruitment,insufficient enrollment,https://clinicaltrials.gov/study/NCT04428775
+NCT04490096,US-listed,TERMINATED,DIAGNOSTIC,2022-04,funding,funding problem,https://clinicaltrials.gov/study/NCT04490096
+NCT04494256,US-listed,TERMINATED,TREATMENT,2025-09,other,sponsor decision,https://clinicaltrials.gov/study/NCT04494256
+NCT04505358,unlocated,WITHDRAWN,TREATMENT,2022-11,,,https://clinicaltrials.gov/study/NCT04505358
+NCT04569084,US-listed,TERMINATED,TREATMENT,2026-06,outcome,futility,https://clinicaltrials.gov/study/NCT04569084
+NCT04579666,US-listed,TERMINATED,TREATMENT,2025-04,outcome,primary and secondary endpoints missed,https://clinicaltrials.gov/study/NCT04579666
+NCT04749433,US-listed,TERMINATED,DIAGNOSTIC,2024-10,other,sponsor and protocol transition,https://clinicaltrials.gov/study/NCT04749433
+NCT04931862,other-country,TERMINATED,TREATMENT,2023-08,,,https://clinicaltrials.gov/study/NCT04931862
+NCT04944784,US-listed,TERMINATED,TREATMENT,2024-11,outcome,interim futility,https://clinicaltrials.gov/study/NCT04944784
+NCT04948645,US-listed,TERMINATED,TREATMENT,2025-07,other,company decision,https://clinicaltrials.gov/study/NCT04948645
+NCT05003921,unlocated,WITHDRAWN,TREATMENT,2026-10,,,https://clinicaltrials.gov/study/NCT05003921
+NCT05053035,US-listed,TERMINATED,TREATMENT,2025-05,other,considering alternative eligibility in future study,https://clinicaltrials.gov/study/NCT05053035
+NCT05151471,US-listed,TERMINATED,TREATMENT,2026-09,outcome,parent trial futility,https://clinicaltrials.gov/study/NCT05151471
+NCT05193994,other-country,TERMINATED,TREATMENT,2025-07,,,https://clinicaltrials.gov/study/NCT05193994
+NCT05237284,US-listed,TERMINATED,TREATMENT,2025-03,outcome,first part missed primary endpoint,https://clinicaltrials.gov/study/NCT05237284
+NCT05349721,US-listed,TERMINATED,TREATMENT,2025-07,other,company decision,https://clinicaltrials.gov/study/NCT05349721
+NCT05442775,US-listed,TERMINATED,TREATMENT,2024-07,outcome,parent trial futility,https://clinicaltrials.gov/study/NCT05442775
+NCT05683860,other-country,TERMINATED,TREATMENT,2026-07,,,https://clinicaltrials.gov/study/NCT05683860
+NCT05866926,other-country,TERMINATED,TREATMENT,2025-02,,,https://clinicaltrials.gov/study/NCT05866926
+NCT05949294,unlocated,WITHDRAWN,TREATMENT,2024-04,,,https://clinicaltrials.gov/study/NCT05949294
+NCT06008249,other-country,TERMINATED,TREATMENT,2026-05,,,https://clinicaltrials.gov/study/NCT06008249
+NCT06215755,other-country,TERMINATED,TREATMENT,2025-12,,,https://clinicaltrials.gov/study/NCT06215755
+NCT06441682,other-country,TERMINATED,TREATMENT,2026-09,,,https://clinicaltrials.gov/study/NCT06441682
+NCT06453668,other-country,TERMINATED,BASIC_SCIENCE,2026-07,,,https://clinicaltrials.gov/study/NCT06453668
+NCT06643481,US-listed,TERMINATED,TREATMENT,2026-11,outcome,primary objective missed,https://clinicaltrials.gov/study/NCT06643481
+NCT06658977,other-country,TERMINATED,TREATMENT,2025-06,,,https://clinicaltrials.gov/study/NCT06658977
+NCT06705478,US-listed,SUSPENDED,TREATMENT,2026-11,other,enrollment paused without stated cause,https://clinicaltrials.gov/study/NCT06705478
+NCT06903286,other-country,WITHDRAWN,TREATMENT,2026-11,,,https://clinicaltrials.gov/study/NCT06903286
+NCT06910384,US-listed,TERMINATED,TREATMENT,2025-12,other,reorganization,https://clinicaltrials.gov/study/NCT06910384

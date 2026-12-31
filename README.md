@@ -12,6 +12,8 @@ Browse [active and planned ALS drug trials](biomedical-impact/active-als-trials.
 
 Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-ledger.md) for candidate evidence, trial outcomes, funding and FDA decisions.
 
+[Where US ALS research slows down](biomedical-impact/us-als-research-delays.md) examines congressional funding, clinical trial startup, reimbursement and the reported reasons for stopping studies.
+
 | Policy and infrastructure | What to follow |
 | --- | --- |
 | [Federal legislation](legislation/federal-120th-congress.md) | Hearings, bill text and agency actions |
