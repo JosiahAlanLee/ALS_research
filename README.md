@@ -6,6 +6,8 @@ This repository tracks the collision between frontier AI governance, U.S. electr
 
 ## Research trackers
 
+Browse [active and planned ALS drug trials](biomedical-impact/active-als-trials.md) by recruitment status, phase and intervention. The [weekly comparison tools](biomedical-impact/registry.md) also watch closed studies for newly posted results.
+
 Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-ledger.md) for candidate evidence, trial outcomes, funding and FDA decisions.
 
 | Policy and infrastructure | What to follow |

@@ -1,6 +1,12 @@
 # AI drug discovery ledger for ALS
 
-[Repository overview](../README.md) · Evidence reviewed 2026-12-31 · Selected public records
+[Repository overview](../README.md) · Evidence reviewed 2026-12-31 · Registry census and selected research reports
+
+**[Browse all matching active ALS drug and biological trials](active-als-trials.md)** · [Search criteria and weekly checks](registry.md)
+
+The 2026-12-29 registry snapshot includes **68 active studies**, of which 60 list treatment as their primary purpose. It also lists 30 planned studies separately. Twelve active records have status verification dates over a year old, including FB1006. The registry count retains these records so readers can check the source.
+
+Two active studies have posted results. See [metformin in C9orf72 ALS/FTD](https://clinicaltrials.gov/study/NCT04220021?tab=results) and [autologous mesenchymal stromal cells](https://clinicaltrials.gov/study/NCT03268603?tab=results). Posting results does not establish benefit.
 
 **What has reached people with ALS?** FB1006 and VRG50635 both reached human studies after AI-assisted target selection. FB1006 enrollment was reported complete, but no outcome table was posted. VRG50635 was terminated. For prosetin, the documented AI role was a planned analysis of trial data. These records do not establish clinical benefit from an AI-discovered ALS drug.
 
@@ -8,7 +14,7 @@
 
 ## Trial register
 
-**Three recently updated records list recruitment.** Three others list ongoing studies closed to recruitment. The last two rows need special care because the registry and company accounts differ. This is a selected sample, not a trial matching service. Check individual sites for availability.
+The eight records below have additional editorial notes. See the [full inventory](active-als-trials.md) for current coverage. The last two rows flag differences between registry and company accounts.
 
 Dates are the last updates **posted on ClinicalTrials.gov**. “Results” means structured registry results. Conference reports and company releases can appear separately. The first six studies provide clinical context, with an AI analysis planned for PRO-101. No AI discovery credit is assigned to those six.
 
