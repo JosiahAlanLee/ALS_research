@@ -1,6 +1,6 @@
 # Do communities with worse connections vote against large infrastructure?
 
-[Infrastructure trust hypothesis](../infrastructure-trust.md) · [All local results](results.md) · [Data and replication](methods.md) · 2026-12-31
+[Infrastructure trust hypothesis](../infrastructure-trust.md) · [All local results](results.md) · [Data and replication](methods.md) · [Trust and service history](service-history/README.md) · 2026-12-31
 
 **The pilot found no consistent relationship between poorer broadband and stronger opposition.** Places with good connections also voted heavily for restrictions. This weakens the simple prediction that present network performance explains local opposition. It leaves open whether past failures, broken promises or poor repair service affect trust.
 

@@ -1,0 +1,20 @@
+state,place,availability,speed,billing,equipment,privacy,interference,caf_ii,caf_ii_auction,caf_bls,acam,q1_2021_yes,q1_2021_no,q3_2023_yes,q3_2023_no
+OH,Conneaut,1,0,3,0,1,1,72,,4407,,,,,
+OH,Defiance,6,2,3,0,0,0,86,,913,58,,,,
+OH,Granville,6,1,0,1,0,0,85,,,,,,,
+OH,Hubbard,2,1,2,0,0,0,35,,,,,,,
+OH,Oregon,3,2,2,2,5,3,,,,,,,,
+OH,Pataskala,8,3,10,2,0,1,356,,,,,,,
+OH,Piqua,4,3,7,0,0,3,88,5,,,,,,
+OH,Sunbury,9,1,6,0,0,0,256,,,,,,,
+OH,Trenton,1,0,1,0,0,1,,,,,,,,
+OH,Upper Sandusky,3,1,1,2,0,0,67,801,,44,,,,
+OH,Urbana,4,2,5,0,0,0,149,,2385,,,,,
+ME,Brownfield,1,1,1,1,0,1,490,,,,323,154,179,387
+ME,Eliot,3,0,1,0,1,0,,,,,1242,899,724,1647
+ME,Freedom,0,0,0,0,0,0,205,,,,190,81,108,188
+ME,North Berwick,1,0,1,1,0,1,,,,,1026,591,391,1094
+ME,Peru,0,0,0,0,0,0,15,,,,327,186,88,375
+ME,Sabattus,1,2,3,0,0,0,,,,,866,597,253,1155
+ME,Wells,4,0,1,0,1,0,,,,,2084,1583,951,2953
+ME,Wiscasset,0,0,0,0,0,0,,3,,,736,549,381,848

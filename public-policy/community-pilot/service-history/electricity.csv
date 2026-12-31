@@ -1,0 +1,28 @@
+state,id,utility,year,ieee_minutes,minutes_without_major_days,ieee_frequency,bundled_residential_cents_kwh
+CA,11208,Los Angeles Department of Water & Power,2020,139.55,114.13,0.74,20.634
+CA,11208,Los Angeles Department of Water & Power,2021,140.24,140.24,0.76,21.192
+CA,14328,Pacific Gas & Electric Co.,2020,444.1,137,1.343,23.645
+CA,14328,Pacific Gas & Electric Co.,2021,626.3,218.2,1.837,25.864
+CA,17609,Southern California Edison Co,2020,201.17,91.3,1.06,18.216
+CA,17609,Southern California Edison Co,2021,179.726,103.769,1.111,21.334
+ME,3266,Central Maine Power Co,2021,327,219.6,2.48,16.461
+ME,3266,Central Maine Power Co,2024,1893.5,215.4,3.37,23.435
+ME,3266,Central Maine Power Co,2025,318.3,177,2.11,27.406
+OH,3542,Duke Energy Ohio Inc,2021,144.25,124.88,1.025,11.202
+OH,3542,Duke Energy Ohio Inc,2024,321.09,102.53,1.045,15.002
+OH,3542,Duke Energy Ohio Inc,2025,177.76,108.39,1.015,16.827
+OH,4922,Dayton Power & Light Co,2021,179.59,107.99,0.99,9.256
+OH,4922,Dayton Power & Light Co,2024,502.58,106.38,1.26,15.321
+OH,4922,Dayton Power & Light Co,2025,167.6,96.48,0.99,16.123
+OH,13998,Ohio Edison Co,2021,162.319,114.438,1.404,12.365
+OH,13998,Ohio Edison Co,2024,233.75,113.96,1.278,16.175
+OH,13998,Ohio Edison Co,2025,243.64,131.45,1.509,16.006
+OH,14006,Ohio Power Co,2021,231,171.4,1.364,13.008
+OH,14006,Ohio Power Co,2024,272.2,158.1,1.13,19.329
+OH,14006,Ohio Power Co,2025,220.7,145.2,1.223,18.972
+OH,15095,City of Piqua - (OH),2021,77.503,13.286,2.252,11.7
+OH,15095,City of Piqua - (OH),2024,25.768,25.768,0.932,12.849
+OH,15095,City of Piqua - (OH),2025,17.734,17.734,0.305,13.208
+OH,18997,The Toledo Edison Co,2021,167.045,68.603,1.119,13.003
+OH,18997,The Toledo Edison Co,2024,121.04,95.4,1.027,16.639
+OH,18997,The Toledo Edison Co,2025,109.6,91.77,0.953,16.485

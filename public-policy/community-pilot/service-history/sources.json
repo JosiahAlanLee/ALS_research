@@ -1,0 +1,11 @@
+{
+  "ebb": "https://www.usac.org/wp-content/uploads/about/documents/acp/EBB-Households-and-Claims-by-County-May-2021-Dec-2021.xlsx",
+  "eia2020": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612020.zip",
+  "eia2021": "https://www.eia.gov/electricity/data/eia861/archive/zip/f8612021.zip",
+  "eia2024": "https://www.eia.gov/electricity/data/eia861/zip/f8612024.zip",
+  "eia2025": "https://www.eia.gov/electricity/data/eia861/zip/f8612025.zip",
+  "cafagg": "https://opendata.usac.org/resource/r59r-rpip.json?$query=select%20deployment_state%2Cupper(deployment_city)%2Cfund_type%2Csum(locations_deployed)%20where%20deployment_state%20in%20('ME'%2C'OH')%20and%20upper(deployment_city)%20in%20('CONNEAUT'%2C'DEFIANCE'%2C'GRANVILLE'%2C'HUBBARD'%2C'OREGON'%2C'PATASKALA'%2C'PIQUA'%2C'SUNBURY'%2C'TRENTON'%2C'UPPER%20SANDUSKY'%2C'URBANA'%2C'BROWNFIELD'%2C'ELIOT'%2C'FREEDOM'%2C'NORTH%20BERWICK'%2C'PERU'%2C'SABATTUS'%2C'WELLS'%2C'WISCASSET')%20and%20filing_year%20%3C%3D%20'2025'%20group%20by%20deployment_state%2Cupper(deployment_city)%2Cfund_type",
+  "m21": "https://www3.maine.gov/sos/sites/maine.gov.sos/files/content/assets/ref1121.xlsx",
+  "m23": "https://www3.maine.gov/sos/sites/maine.gov.sos/files/content/assets/referendum-20election-20nov.xlsx",
+  "fccagg": "https://opendata.fcc.gov/resource/3xyp-aqkj.json?$query=select%20state%2Cupper(city)%2Cissue_type%2Cissue%2Ccount(*)%20where%20state%20in%20('ME'%2C'OH')%20and%20upper(city)%20in%20('CONNEAUT'%2C'DEFIANCE'%2C'GRANVILLE'%2C'HUBBARD'%2C'OREGON'%2C'PATASKALA'%2C'PIQUA'%2C'SUNBURY'%2C'TRENTON'%2C'UPPER%20SANDUSKY'%2C'URBANA'%2C'BROWNFIELD'%2C'ELIOT'%2C'FREEDOM'%2C'NORTH%20BERWICK'%2C'PERU'%2C'SABATTUS'%2C'WELLS'%2C'WISCASSET')%20and%20date_created%20between%20'2020-01-01T00%3A00%3A00'%20and%20'2025-12-31T23%3A59%3A59'%20group%20by%20state%2Cupper(city)%2Cissue_type%2Cissue%20limit%205000"
+}
