@@ -8,7 +8,7 @@ This repository tracks the collision between frontier AI governance, U.S. electr
 
 **[Who gets reliable service when infrastructure expands?](communications-infrastructure/README.md)** This research brief traces US telecom regulation and service quality, examines [why communities oppose data centers](public-policy/infrastructure-trust.md) and compares [two nuclear power agreements](energy-and-grid/hyperscaler-power-agreements.md). It also asks [how public research teams obtain compute](public-policy/scientific-compute-access.md).
 
-Browse [active and planned ALS drug trials](biomedical-impact/active-als-trials.md) by recruitment status, phase and intervention. The [weekly comparison tools](biomedical-impact/registry.md) also watch closed studies for newly posted results.
+Browse [active and planned ALS drug, biological and genetic trials](biomedical-impact/active-als-trials.md) by recruitment status, phase and intervention. The [weekly comparison tools](biomedical-impact/registry.md) also watch closed studies for newly posted results.
 
 Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-ledger.md) for candidate evidence, trial outcomes, funding and FDA decisions.
 

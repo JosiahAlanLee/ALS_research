@@ -2,7 +2,7 @@
   "dataTimestamp": "2026-12-29T10:00:05",
   "query": {
     "fields": "NCTId,BriefTitle,OfficialTitle,Condition,OverallStatus,InterventionType,InterventionName,LastUpdatePostDate,ResultsFirstPostDate,Phase,HasResults,StudyFirstPostDate,StudyType,DesignPrimaryPurpose,StatusVerifiedDate",
-    "filter.advanced": "AREA[StudyType]INTERVENTIONAL AND (AREA[InterventionType]DRUG OR AREA[InterventionType]BIOLOGICAL)",
+    "filter.advanced": "AREA[StudyType]INTERVENTIONAL AND (AREA[InterventionType]DRUG OR AREA[InterventionType]BIOLOGICAL OR AREA[InterventionType]GENETIC)",
     "query.term": "AREA[Condition](ALS OR \"Amyotrophic Lateral Sclerosis\" OR \"Lou Gehrig\" OR \"Motor Neuron Disease\" OR \"Motor Neurone Disease\" OR MND) OR AREA[BriefTitle](ALS OR \"Amyotrophic Lateral Sclerosis\" OR \"Lou Gehrig\" OR \"Motor Neuron Disease\" OR \"Motor Neurone Disease\" OR MND) OR AREA[OfficialTitle](ALS OR \"Amyotrophic Lateral Sclerosis\" OR \"Lou Gehrig\" OR \"Motor Neuron Disease\" OR \"Motor Neurone Disease\" OR MND)"
   },
   "records": {
@@ -2586,6 +2586,33 @@
       "title": "Study of Ozanezumab (GSK1223249) Versus Placebo in the Treatment of Amyotrophic Lateral Sclerosis",
       "updated": "2017-12-21",
       "verified": "2017-11"
+    },
+    "NCT01758510": {
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis",
+        "Motor Neuron Disease",
+        "Neuromuscular Disease",
+        "Neurodegenerative Disease",
+        "Central Nervous System Disease"
+      ],
+      "first": "2013-01-01",
+      "interventions": [
+        {
+          "name": "HYNR-CS-Allo",
+          "type": "GENETIC"
+        }
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "posted": "",
+      "purpose": "TREATMENT",
+      "results": false,
+      "scope": "ALS",
+      "status": "COMPLETED",
+      "title": "Safety Study of HLA-haplo Matched Allogenic Bone Marrow Derived Stem Cell Treatment in Amyotrophic Lateral Sclerosis",
+      "updated": "2019-05-16",
+      "verified": "2019-05"
     },
     "NCT01759784": {
       "conditions": [
@@ -11299,6 +11326,10 @@
       "first": "2025-12-17",
       "interventions": [
         {
+          "name": "VTx-002",
+          "type": "GENETIC"
+        },
+        {
           "name": "Preventative (Prophylactic) Medication - Corticosteroids: Methylprednisolone",
           "type": "DRUG"
         }
@@ -11315,6 +11346,29 @@
       "title": "Study is to Assess the Safety and Tolerability of VTx-002 in Participants With ALS",
       "updated": "2026-11-13",
       "verified": "2026-09"
+    },
+    "NCT07290062": {
+      "conditions": [
+        "Amyotrophic Lateral Sclerosis"
+      ],
+      "first": "2025-12-17",
+      "interventions": [
+        {
+          "name": "INS1202",
+          "type": "GENETIC"
+        }
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "posted": "",
+      "purpose": "TREATMENT",
+      "results": false,
+      "scope": "ALS",
+      "status": "RECRUITING",
+      "title": "Safety and Pharmacodynamics of INS1202 Gene Therapy in Patients With Amyotrophic Lateral Sclerosis",
+      "updated": "2026-12-15",
+      "verified": "2026-12"
     },
     "NCT07294144": {
       "conditions": [
@@ -11616,6 +11670,34 @@
       "updated": "2026-05-20",
       "verified": "2026-05"
     },
+    "NCT07567664": {
+      "conditions": [
+        "Neurodegenerative Disease",
+        "Behavioral Variant Frontotemporal Dementia (bvFTD)",
+        "Primary Progressive Aphasia(PPA)",
+        "Progressive Supranuclear Palsy(PSP)",
+        "Amyotrophic Lateral Sclerosis (ALS)",
+        "Cortical Basal Syndrome (CBS)"
+      ],
+      "first": "2026-05-05",
+      "interventions": [
+        {
+          "name": "Blood sample for genetic analysis",
+          "type": "GENETIC"
+        }
+      ],
+      "phase": [
+        "NA"
+      ],
+      "posted": "",
+      "purpose": "DIAGNOSTIC",
+      "results": false,
+      "scope": "review",
+      "status": "ENROLLING_BY_INVITATION",
+      "title": "Tracking and Predicting How Brain Damage Spreads in Neurodegenerative Diseases",
+      "updated": "2026-05-05",
+      "verified": "2026-04"
+    },
     "NCT07571174": {
       "conditions": [
         "Amyotrophic Lateral Sclerosis"
@@ -11684,6 +11766,30 @@
       "title": "Pilot Trial Utilizing β-hydroxy-β-methylbutyrate to Lower IGFBP7 Levels in People With ALS",
       "updated": "2026-11-04",
       "verified": "2026-11"
+    },
+    "NCT07618585": {
+      "conditions": [
+        "ALS - Amyotrophic Lateral Sclerosis",
+        "ALS (Amyotrophic Lateral Sclerosis)"
+      ],
+      "first": "2026-06-01",
+      "interventions": [
+        {
+          "name": "NTF001 Injection",
+          "type": "GENETIC"
+        }
+      ],
+      "phase": [
+        "PHASE1"
+      ],
+      "posted": "",
+      "purpose": "TREATMENT",
+      "results": false,
+      "scope": "ALS",
+      "status": "ACTIVE_NOT_RECRUITING",
+      "title": "Safety and Efficacy of Intrathecal NTF001 Injection in ALS",
+      "updated": "2026-06-01",
+      "verified": "2026-05"
     },
     "NCT07660614": {
       "conditions": [

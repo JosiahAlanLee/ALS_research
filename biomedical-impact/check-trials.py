@@ -3,7 +3,9 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
+
+HEADERS = {"User-Agent": "ALS-Research-Tracker/1.1 (+https://github.com/JosiahAlanLee/ALS_research)"}
 
 LEDGER = Path(__file__).with_name("ai-drug-discovery-ledger.md")
 
@@ -20,7 +22,7 @@ def main():
             sys.exit(f"Invalid or duplicate trial row: {line}")
         nct = match[1]
         seen.add(nct)
-        with urlopen(f"https://clinicaltrials.gov/api/v2/studies/{nct}", timeout=20) as response:
+        with urlopen(Request(f"https://clinicaltrials.gov/api/v2/studies/{nct}", headers=HEADERS), timeout=20) as response:
             study = json.load(response)
         protocol = study["protocolSection"]
         if protocol["identificationModule"]["nctId"] != nct:

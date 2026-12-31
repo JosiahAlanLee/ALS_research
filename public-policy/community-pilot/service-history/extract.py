@@ -17,7 +17,10 @@ urls = json.loads((root / "sources.json").read_text())
 def source(key):
     path = cache / key
     if not path.exists():
-        with urllib.request.urlopen(urls[key], timeout=100) as response:
+        request = urllib.request.Request(urls[key], headers={
+            "User-Agent": "ALS-Research-Tracker/1.1 (+https://github.com/JosiahAlanLee/ALS_research)"
+        })
+        with urllib.request.urlopen(request, timeout=100) as response:
             path.write_bytes(response.read())
     return path.read_bytes()
 
@@ -46,7 +49,21 @@ for year, index in [(21, 2), (23, 8)]:
 
 fcc = json.loads(source("fccagg"))
 assert len(fcc) < 5000
+phone = {
+    "Availability (including rural call completion)": "phone_availability",
+    "Equipment": "phone_equipment",
+    "Interference (including signal jammers)": "phone_interference",
+    "Billing": "phone_billing",
+    "Cramming (unauthorized charges on your phone bill)": "phone_cramming",
+    "Number Portability (keeping your number if you change providers)": "phone_portability",
+    "Privacy": "phone_privacy",
+    "Unwanted Calls": "phone_unwanted",
+    "Junk Faxes": "phone_faxes",
+}
 for r in fcc:
+    key = (r["state"], r["upper_city"])
+    if r["issue_type"] == "Phone" and key in data:
+        data[key][phone[r["issue"]]] = int(r["count"])
     if r["issue_type"] == "Internet" and (r["state"], r["upper_city"]) in data:
         data[r["state"], r["upper_city"]][r["issue"]] = int(r["count"])
 for r in json.loads(source("cafagg")):
@@ -60,8 +77,8 @@ for s, p in places:
     counts = [d.get(i, 0) for i in ("Availability", "Speed", "Billing", "Equipment", "Privacy", "Interference")]
     funds = [d.get(i) for i in ("CAF II", "CAF II Auc", "CAF-BLS", "ACAM")]
     ballots = [*d[21], *d[23]] if s == "ME" else [None]*4
-    rows.append([s, p, *counts, *funds, *ballots])
-save("places.csv", "state place availability speed billing equipment privacy interference caf_ii caf_ii_auction caf_bls acam q1_2021_yes q1_2021_no q3_2023_yes q3_2023_no", rows)
+    rows.append([s, p, *counts, *funds, *ballots, *(d.get(k, 0) for k in phone.values())])
+save("places.csv", "state place availability speed billing equipment privacy interference caf_ii caf_ii_auction caf_bls acam q1_2021_yes q1_2021_no q3_2023_yes q3_2023_no " + " ".join(phone.values()), rows)
 
 rows = []
 for year in (2020, 2021, 2024, 2025):

@@ -9,7 +9,9 @@ from tempfile import NamedTemporaryFile
 import time
 from urllib.error import URLError
 from urllib.parse import urlencode
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
+
+HEADERS = {"User-Agent": "ALS-Research-Tracker/1.1 (+https://github.com/JosiahAlanLee/ALS_research)"}
 
 ROOT = Path(__file__).resolve().parent
 BASE = ROOT / "als-registry.json"
@@ -18,15 +20,17 @@ WEB = "https://clinicaltrials.gov/study/"
 ACTIVE = ("RECRUITING", "ENROLLING_BY_INVITATION", "ACTIVE_NOT_RECRUITING")
 PLANNED = "NOT_YET_RECRUITING"
 STATUSES = {*ACTIVE, PLANNED, "SUSPENDED", "COMPLETED", "TERMINATED", "WITHDRAWN", "UNKNOWN"}
-TYPES = {"DRUG", "BIOLOGICAL"}
+TYPES = ("DRUG", "BIOLOGICAL", "GENETIC")
 TERMS = 'ALS OR "Amyotrophic Lateral Sclerosis" OR "Lou Gehrig" OR "Motor Neuron Disease" OR "Motor Neurone Disease" OR MND'
-FILTER = "AREA[StudyType]INTERVENTIONAL AND (AREA[InterventionType]DRUG OR AREA[InterventionType]BIOLOGICAL)"
+FILTER = "AREA[StudyType]INTERVENTIONAL AND (" + " OR ".join(
+    "AREA[InterventionType]" + kind for kind in TYPES
+) + ")"
 
 
 def get(path):
     for attempt in range(3):
         try:
-            with urlopen(API + path, timeout=45) as response:
+            with urlopen(Request(API + path, headers=HEADERS), timeout=45) as response:
                 return json.load(response)
         except URLError as error:
             if attempt == 2 or getattr(error, "code", 500) in (400, 403, 404):
@@ -82,9 +86,12 @@ def extract(key, study):
     conditions = p["conditionsModule"]["conditions"]
     titles = [ident["briefTitle"], ident.get("officialTitle", "")]
     match = any(ALS.search(text) for text in conditions + titles) and key not in COLLISIONS
+    purpose = design.get("designInfo", {}).get("primaryPurpose", "")
+    if all(x["type"] == "GENETIC" for x in drugs) and purpose != "TREATMENT":
+        match = False
     return dict(
         scope="ALS" if match else "review", title=titles[0], conditions=conditions,
-        phase=design.get("phases", []), purpose=design.get("designInfo", {}).get("primaryPurpose", ""),
+        phase=design.get("phases", []), purpose=purpose,
         interventions=drugs, status=status["overallStatus"], verified=status.get("statusVerifiedDate", ""),
         first=status["studyFirstPostDateStruct"]["date"], updated=status["lastUpdatePostDateStruct"]["date"],
         results=study["hasResults"], posted=status.get("resultsFirstPostDateStruct", {}).get("date", ""),
@@ -106,6 +113,21 @@ def clean(value):
     return re.sub(r"([\\|*_\[\]~" + chr(96) + r"])", r"\\\1", escape(" ".join(value.split())))
 
 
+def stale_status(verified, stamp):
+    """Compare at the precision supplied. Feb 29 uses Feb 28 in the prior year."""
+    from datetime import date
+    if not verified:
+        return True
+    day = date.fromisoformat(stamp[:10])
+    if len(verified) == 7:
+        return verified < f"{day.year - 1:04d}-{day.month:02d}"
+    try:
+        cutoff = day.replace(year=day.year - 1)
+    except ValueError:
+        cutoff = day.replace(year=day.year - 1, day=28)
+    return date.fromisoformat(verified) < cutoff
+
+
 def render(data):
     stamp = data["dataTimestamp"][:10]
     rows = data["records"]
@@ -115,7 +137,7 @@ def render(data):
     with_results = sum(r["results"] for r in active)
     review = {k: r for k, r in rows.items() if r["scope"] == "review" and r["status"] in (*ACTIVE, PLANNED)}
     lines = [
-        "# ALS drug and biological trials",
+        "# ALS drug, biological and genetic trials",
         "", "[Evidence ledger](ai-drug-discovery-ledger.md) · [All records (JSON)](als-registry.json) · [Methods and refresh](registry.md)",
         "", f"ClinicalTrials.gov data dated **{stamp}**. **{len(active)} active studies** include "
         f"{counts['RECRUITING']} recruiting, {counts['ENROLLING_BY_INVITATION']} by invitation and "
@@ -136,7 +158,7 @@ def render(data):
         lines.extend(["| Study | Interventions | Phase / purpose | Updated | Results |",
                       "| --- | --- | --- | --- | --- |"])
         for key, r in sorted(group.items(), key=lambda item: (item[1]["updated"], item[0]), reverse=True):
-            stale = not r["verified"] or r["verified"] < str(int(stamp[:4])-1) + stamp[4:7]
+            stale = stale_status(r["verified"], stamp)
             url = WEB + key
             result = f"[{r['posted'] or 'Posted'}]({url}?tab=results)" if r["results"] else "—"
             names = ", ".join(clean(x["name"]) for x in r["interventions"])

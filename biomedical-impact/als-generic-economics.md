@@ -71,6 +71,12 @@ Divide spending left after grants by the expected discounted patient-years suppl
 
 Run `python3 generic_economics.py` to reproduce the [scenario table](generic-scenarios.csv). The five-year horizon is an assumption independent of legal exclusivity. The model measures private cost recovery. Estimating public value also requires evidence of health benefit, harms, caregiver impact and opportunity cost.
 
+## Cost timing and ongoing obligations
+
+The scenarios treat the stated outlay and grant as present values. If $10 million instead means four equal nominal payments in years 0–3, discounting at 8% gives $2.5 million × (1 + 1/1.08 + 1/1.08² + 1/1.08³) ≈ $8.94 million. That is 10.6% below paying the same nominal sum immediately. Discount scheduled grant payments separately. Interim stopping can reduce expected later spending further, but the magnitude depends on the probability of reaching each stage. Do not discount an already discounted cost twice.
+
+A successful applicant also faces [postmarketing safety reporting](https://www.law.cornell.edu/cfr/text/21/314.80) and [other reporting duties](https://www.law.cornell.edu/cfr/text/21/314.81). The scenarios omit fixed monitoring, labeling and legal costs. For example, an assumed $100,000 annual fixed cost incurred only after success during the five sales years would add $500 per sponsor patient-year at 10% of 2,000 annual patient-years and $2,500 at 2%. The assumed shares do not measure actual generic dispensing. The model cannot allocate legal liability or prove that public financing is necessary.
+
 ## Decision for this ledger
 
 Prioritize an independent evidence review of gefitinib over a commercial sales projection. Keep risperidone at the computational stage. If a candidate earns a clinical rationale, compare a publicly funded platform study with an industry-sponsored application using the same endpoints and reporting obligations. Require a costed protocol, evidence of sponsor interest or refusal, verified coverage criteria and a plan for open results even if the study fails. Where sales cannot support the work, a public or philanthropic contract for evidence could keep multiple suppliers in the market. No payment commitment has been identified for that proposal.

@@ -2,11 +2,11 @@
 
 [Repository overview](../README.md) · Evidence reviewed 2026-12-31 · Registry census and selected research reports
 
-**[Browse all matching active ALS drug and biological trials](active-als-trials.md)** · [Search criteria and weekly checks](registry.md)
+**[Browse all matching active ALS drug, biological and genetic trials](active-als-trials.md)** · [Search criteria and weekly checks](registry.md)
 
 [Who pays to test AI-ranked generics?](als-generic-economics.md) Compare patent incentives, NIH funding, reimbursement and sponsor economics.
 
-The 2026-12-29 registry snapshot includes **68 active studies**, of which 60 list treatment as their primary purpose. It also lists 30 planned studies separately. Twelve active records have status verification dates over a year old, including FB1006. The registry count retains these records so readers can check the source.
+The 2026-12-29 registry snapshot includes **70 active studies**, of which 62 list treatment as their primary purpose. It also lists 30 planned studies separately. Twelve active records have status verification dates over a year old, including FB1006. The registry count retains these records so readers can check the source.
 
 Two active studies have posted results. See [metformin in C9orf72 ALS/FTD](https://clinicaltrials.gov/study/NCT04220021?tab=results) and [autologous mesenchymal stromal cells](https://clinicaltrials.gov/study/NCT03268603?tab=results). Posting results does not establish benefit.
 
@@ -28,7 +28,7 @@ Dates are the last updates **posted on ClinicalTrials.gov**. “Results” means
 | CT-004 · Tofersen (ATLAS) · [NCT04856982](https://clinicaltrials.gov/study/NCT04856982) · 3 | Active, not recruiting | 2026-12-09 | No | Time to clinically manifest ALS in presymptomatic SOD1 variant carriers. REG-001 below concerns a different population. |
 | CT-005 · Metformin · [NCT04220021](https://clinicaltrials.gov/study/NCT04220021) · 2 | Active, not recruiting | 2026-08-20 | Yes | C9orf72 ALS/FTD. Registry results first posted 2025-12-02. See the 24-week outcomes below. |
 | CT-006 · Prosetin (PRO-101) · [NCT05279755](https://clinicaltrials.gov/study/NCT05279755) · 1 | Active, not recruiting | 2026-04-27 | No | Safety and tolerability. Sponsor follow-up in October 2026 is newer than this record. |
-| ALS-006 · FB1006 · [NCT05923905](https://clinicaltrials.gov/study/NCT05923905) · 4 | Recruiting | 2023-11-22 | No | **Stale.** Enrollment subsequently reported complete. Primary measure is disability on the ROADS scale. Excluded from the recruiting count. |
+| ALS-006 · FB1006 · [NCT05923905](https://clinicaltrials.gov/study/NCT05923905) · 4 | Recruiting | 2023-11-22 | No | **Stale.** Enrollment subsequently reported complete. Primary measure is disability on the ROADS scale. Included in the registry recruiting count pending an update. |
 | ALS-003 · VRG50635 · [NCT06215755](https://clinicaltrials.gov/study/NCT06215755) · 1 | Terminated | 2025-12-15 | No | Registry lists safety as primary and plasma neurofilament light chain (NfL) as secondary. See the conference results below. |
 
 ### CT-005 · How to read posted results during follow-up

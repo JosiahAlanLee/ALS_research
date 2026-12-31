@@ -1,19 +1,20 @@
-# ALS drug and biological trials
+# ALS drug, biological and genetic trials
 
 [Evidence ledger](ai-drug-discovery-ledger.md) · [All records (JSON)](als-registry.json) · [Methods and refresh](registry.md)
 
-ClinicalTrials.gov data dated **2026-12-29**. **68 active studies** include 38 recruiting, 5 by invitation and 25 closed to new enrollment. **2** have posted results. Another **30** have yet to recruit.
+ClinicalTrials.gov data dated **2026-12-29**. **70 active studies** include 39 recruiting, 5 by invitation and 26 closed to new enrollment. **2** have posted results. Another **30** have yet to recruit.
 
 Counts use registry status, including older entries. † marks status verification missing or over a year old. Check individual sites before assuming enrollment is open. FB1006 has a [known discrepancy](ai-drug-discovery-ledger.md#trial-register).
 
 Each row is one NCT record. Interventions include controls and diagnostic agents. Purpose and phase follow the registry. A result date links to the posted tables. A dash means no posted results or an unspecified field.
 
-## Recruiting (38)
+## Recruiting (39)
 
 | Study | Interventions | Phase / purpose | Updated | Results |
 | --- | --- | --- | --- | --- |
 | [NCT07855211](https://clinicaltrials.gov/study/NCT07855211) A Study to Learn About the Safety of BIIB147 and Its Effects in Adults With Amyotrophic Lateral Sclerosis (ALS) | BIIB147, Placebo | 1/2 / treatment | 2026-12-21 | — |
 | [NCT07017946](https://clinicaltrials.gov/study/NCT07017946) Intestinal Microbiome Transplant in ALS | MTP-101C | 1/2 / treatment | 2026-12-18 | — |
+| [NCT07290062](https://clinicaltrials.gov/study/NCT07290062) Safety and Pharmacodynamics of INS1202 Gene Therapy in Patients With Amyotrophic Lateral Sclerosis | INS1202 | 1 / treatment | 2026-12-15 | — |
 | [NCT07118319](https://clinicaltrials.gov/study/NCT07118319) The Safety, Tolerability and Preliminary Efficacy of Derived Motor Neuron Progenitor Cells (XS228CN) in Subjects With Amyotrophic Lateral Sclerosis | Human Allogeneic Induced Pluripotent Stem Cells (iPSCs) -Derived Motor Neuron Progenitor Cells (XS228CN), Human Allogeneic Induced Pluripotent Stem Cells (iPSCs) -Derived Motor Neuron Progenitor Cells (XS228CN) | 1 / treatment | 2026-12-11 | — |
 | [NCT07571174](https://clinicaltrials.gov/study/NCT07571174) A Substudy of LY4256984 in Participants With Sporadic Amyotrophic Lateral Sclerosis | LY4256984 | 1 / basic science | 2026-12-04 | — |
 | [NCT07660614](https://clinicaltrials.gov/study/NCT07660614) A Study of LTX-002 in Adult Participants With Amyotrophic Lateral Sclerosis | LTX-002 | 1/2 / treatment | 2026-12-03 | — |
@@ -23,7 +24,7 @@ Each row is one NCT record. Interventions include controls and diagnostic agents
 | [NCT07833618](https://clinicaltrials.gov/study/NCT07833618) A Phase II Study of ALT001 in Patients With Amyotrophic Lateral Sclerosis (ALS) | ALT001 1.0 μg/kg, ALT001 2.0 μg/kg, Placebo | 2 / treatment | 2026-11-24 | — |
 | [NCT06527222](https://clinicaltrials.gov/study/NCT06527222) A Study of Ranolazine in ALS | Ranolazine, Ranolazine, Placebo | 2 / treatment | 2026-11-18 | — |
 | [NCT07322003](https://clinicaltrials.gov/study/NCT07322003) Pridopidine Phase 3 Study to Evaluate Efficacy and Safety in ALS | Pridopidine, Placebo | 3 / treatment | 2026-11-17 | — |
-| [NCT07287397](https://clinicaltrials.gov/study/NCT07287397) Study is to Assess the Safety and Tolerability of VTx-002 in Participants With ALS | Preventative (Prophylactic) Medication - Corticosteroids: Methylprednisolone | 1/2 / treatment | 2026-11-13 | — |
+| [NCT07287397](https://clinicaltrials.gov/study/NCT07287397) Study is to Assess the Safety and Tolerability of VTx-002 in Participants With ALS | VTx-002, Preventative (Prophylactic) Medication - Corticosteroids: Methylprednisolone | 1/2 / treatment | 2026-11-13 | — |
 | [NCT07100119](https://clinicaltrials.gov/study/NCT07100119) A Study of LY4256984 in Participants With Sporadic Amyotrophic Lateral Sclerosis | LY4256984, Placebo | 1 / basic science | 2026-11-05 | — |
 | [NCT07674667](https://clinicaltrials.gov/study/NCT07674667) FUNCtion ALS: Aiming to Restore UNC13A Function in People Living With ALS | TRCN-1023 | 1/2 / treatment | 2026-10-14 | — |
 | [NCT06249867](https://clinicaltrials.gov/study/NCT06249867) A Study to Assess the Safety, Tolerability, and Pharmacology of Darifenacin in Patients With ALS | Darifenacin 7.5 MG Extended Release Oral Tablet, Placebo | 2 / treatment | 2026-10-09 | — |
@@ -61,7 +62,7 @@ Each row is one NCT record. Interventions include controls and diagnostic agents
 | [NCT07095686](https://clinicaltrials.gov/study/NCT07095686) Personalized Antisense Oligonucleotide for Participants With CHCHD10 ALS | nL-CHCHD-001 | 1/2 / treatment | 2026-07-13 | — |
 | [NCT06782958](https://clinicaltrials.gov/study/NCT06782958) Safety, Tolerability, and Pharmacokinetics of FHND1002 Granules in Healthy Adults | 50mg FHND1002, 100mg FHND1002, 150 mg FHND1002, 200 mg FHND1002（fasting）, 250mg FHND1002, 200mg FHND1002(postprandial) | 1 / treatment | 2025-01-20 † | — |
 
-## Active, not recruiting (25)
+## Active, not recruiting (26)
 
 | Study | Interventions | Phase / purpose | Updated | Results |
 | --- | --- | --- | --- | --- |
@@ -82,6 +83,7 @@ Each row is one NCT record. Interventions include controls and diagnostic agents
 | [NCT07410806](https://clinicaltrials.gov/study/NCT07410806) HEALEY ALS Platform Trial - Regimen I NUZ-001 | NUZ-001, Matching placebo | 2/3 / treatment | 2026-07-20 | — |
 | [NCT06977451](https://clinicaltrials.gov/study/NCT06977451) Personalized Antisense Oligonucleotide for a Single Participant With CHCHD10 ALS | nL-CHCHD-001 | 1/2 / treatment | 2026-07-13 | — |
 | [NCT06392126](https://clinicaltrials.gov/study/NCT06392126) Personalized Antisense Oligonucleotide Therapy for A Single Participant With CHCHD10 ALS | nL-CHCHD-001 | 1/2 / treatment | 2026-07-13 | — |
+| [NCT07618585](https://clinicaltrials.gov/study/NCT07618585) Safety and Efficacy of Intrathecal NTF001 Injection in ALS | NTF001 Injection | 1 / treatment | 2026-06-01 | — |
 | [NCT05633459](https://clinicaltrials.gov/study/NCT05633459) A Study Evaluating the Safety and Tolerability of QRL-201 in ALS | Multiple ascending doses of QRL-201, Multiple ascending doses of Placebo, QRL-201, Placebo, QRL-201 | 1 / treatment | 2026-05-15 | — |
 | [NCT05279755](https://clinicaltrials.gov/study/NCT05279755) A Study to Evaluate the Safety and Pharmacokinetics of Single and Multiple Doses of Prosetin in Healthy Volunteers and Participants With ALS | prosetin, placebo | 1 / treatment | 2026-04-27 | — |
 | [NCT03268603](https://clinicaltrials.gov/study/NCT03268603) Intrathecal Autologous Adipose-derived Mesenchymal Stromal Cells for Amyotrophic Lateral Sclerosis (ALS) | Autologous Adipose-derived Mesenchymal Stromal Cells | 2 / treatment | 2026-03-09 | [2025-04-02](https://clinicaltrials.gov/study/NCT03268603?tab=results) |
@@ -126,6 +128,8 @@ Each row is one NCT record. Interventions include controls and diagnostic agents
 | [NCT06645197](https://clinicaltrials.gov/study/NCT06645197) An IIT Clinical Study to Evaluate the Safety, Tolerability, and Preliminary Efficacy of a Single Intrathecal Injection of SNUG01 in Patients with Amyotrophic Lateral Sclerosis | SNUG01 | Early 1 / treatment | 2024-10-16 † | — |
 | [NCT06391645](https://clinicaltrials.gov/study/NCT06391645) Nerve Growth Factor Encapsulated With 2-methacryloyloxyethyl Phosphorylcholine Nanocapsules in the Treatment of Amyotrophic Lateral Sclerosis | Nerve Growth Factor | 2/3 / treatment | 2024-04-30 † | — |
 
-## Additional matches for manual review (0)
+## Additional matches for manual review (1)
 
-None.
+| Study | Interventions | Phase / purpose | Updated | Results |
+| --- | --- | --- | --- | --- |
+| [NCT07567664](https://clinicaltrials.gov/study/NCT07567664) Tracking and Predicting How Brain Damage Spreads in Neurodegenerative Diseases | Blood sample for genetic analysis | NA / diagnostic | 2026-05-05 | — |

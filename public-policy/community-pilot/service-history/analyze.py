@@ -28,8 +28,11 @@ assert len(places) == len(votes) == 19
 assert set(votes) == {(r["state"], r["place"]) for r in places}
 for state in ("OH", "ME"):
     rows = [r for r in places if r["state"] == state]
-    print(state, "complaints by category", [sum(int(r[k]) for r in rows) for k in list(rows[0])[2:8]])
-    print("CAF matches", sum(any(list(r.values())[8:12]) for r in rows))
+    for label, keys in (("Internet", "availability speed billing equipment privacy interference".split()),
+                        ("Phone", [k for k in rows[0] if k.startswith("phone_")])):
+        totals = {k: sum(int(r[k]) for r in rows) for k in keys}
+        print(state, label, sum(totals.values()), totals)
+    print("CAF matches", sum(any(r[k] for k in ("caf_ii", "caf_ii_auction", "caf_bls", "acam")) for r in rows))
 rows = [r for r in places if r["state"] == "ME"]
 for prefix in ("q1_2021_", "q3_2023_"):
     for include_size in (False, True):
@@ -40,6 +43,7 @@ for prefix in ("q1_2021_", "q3_2023_"):
               (rho(pairs), min(loo), max(loo)))
 electric = read("electricity.csv")
 assert len(set((r["id"], r["year"]) for r in electric)) == len(electric) == 27
+electric.sort(key=lambda r: int(r["year"]))
 for uid in sorted(set(r["id"] for r in electric)):
     prices = [float(r["bundled_residential_cents_kwh"]) for r in electric if r["id"] == uid]
     print(uid, "change %.1f%%" % (100*(prices[-1]/prices[0]-1)))
