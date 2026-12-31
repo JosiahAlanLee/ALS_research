@@ -2,6 +2,16 @@
 
 [Overview](../README.md) · Reviewed 2026-12-31
 
+## Compare the projects
+
+| Project | Starting point | What to verify |
+| --- | --- | --- |
+| GRID-001 · Palisades | Restart licensing milestone | Electricity delivered and buyer evidence |
+| [GRID-002 · Susquehanna](hyperscaler-power-agreements.md) | Operating reactor with a revised AWS contract | Grid delivery, existing production and incremental supply |
+| [GRID-003 · Crane](hyperscaler-power-agreements.md) | Microsoft agreement tied to a planned restart | Regulatory approvals, actual restart and generation |
+
+Read the [ratepayer analysis](ratepayer-cost-allocation.md) together with [cancellation risk](stranded-asset-risk.md). The [siting surveys](../public-policy/infrastructure-trust.md) distinguish public attitudes toward data centers from those toward nuclear plants.
+
 ## GRID-001 · Palisades, Michigan
 
 On 2025-07-24 the US Nuclear Regulatory Commission [announced licensing actions for the Palisades restart](https://www.nrc.gov/about-nrc/news-releases/2025/nrc-approves-major-licensing-actions-required-restart-palisades-npp). This entry records a regulatory milestone. The announcement alone cannot establish delivered electricity, a data center customer or a change in household bills.

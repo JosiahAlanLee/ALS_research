@@ -6,6 +6,8 @@ This repository tracks the collision between frontier AI governance, U.S. electr
 
 ## Research trackers
 
+**[Who gets reliable service when infrastructure expands?](communications-infrastructure/README.md)** This research brief traces US telecom regulation and service quality, examines [why communities oppose data centers](public-policy/infrastructure-trust.md) and compares [two nuclear power agreements](energy-and-grid/hyperscaler-power-agreements.md). It also asks [how public research teams obtain compute](public-policy/scientific-compute-access.md).
+
 Browse [active and planned ALS drug trials](biomedical-impact/active-als-trials.md) by recruitment status, phase and intervention. The [weekly comparison tools](biomedical-impact/registry.md) also watch closed studies for newly posted results.
 
 Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-ledger.md) for candidate evidence, trial outcomes, funding and FDA decisions.
@@ -15,6 +17,8 @@ Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-l
 | [Federal legislation](legislation/federal-120th-congress.md) | Hearings, bill text and agency actions |
 | [State compute limits](legislation/state-compute-caps.md) | California proposals and research exemptions |
 | [METR and independent audits](evaluations/metr-and-audits.md) | Measurement limits and disclosures |
+| [Communications investment](communications-infrastructure/infrastructure-investment-ledger.md) | Regulation, maintenance, outages and household access |
+| [Host community agreements](public-policy/community-benefit-agreements.md) | Enforceable conditions, payments and local outcomes |
 | [Nuclear power and data centers](energy-and-grid/nuclear-and-datacenters.md) | Licensing, delivered power and ratepayer impacts |
 
 The original synthesis below preserves the December 2026 perspective. Treat its 2027 watchlist as questions for follow-up. Each tracker identifies the evidence reviewed and remaining gaps.
