@@ -6,6 +6,8 @@ In April 2026, St. Louis announced terms for a data center development that woul
 
 This is a concrete link between telecom and data center politics. The claim that past telecom failures cause people to oppose data centers or nuclear plants requires different evidence.
 
+Read the [community pilot and replication files](../public-policy/community-pilot/README.md) for local votes and measured network performance.
+
 ## Findings
 
 | Question | What the evidence supports |

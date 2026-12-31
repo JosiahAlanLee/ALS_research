@@ -1,0 +1,20 @@
+state,place,measure,yes,no,nuclear_yes,nuclear_no,maine_pdf_page,fiber_provider,fiber_pct,listing_month,alternate_fiber_pct,alternate_as_of,alternate_cable_pct
+OH,Conneaut,over 25 MW,2301,1218,,,,Spectrum,88.4,2026-01,99,2025-12,99
+OH,Defiance,over 25 MW,3866,2112,,,,Spectrum,67.8,2026-01,99,2026-06,99
+OH,Granville,ban,2055,434,,,,Spectrum,85.9,2026-01,83,2026-06,100
+OH,Hubbard,ban,2653,810,,,,Spectrum,88.4,2026-01,59,2026-06,99
+OH,Oregon,over 25 MW,5111,3289,,,,AT&T Fiber,80,2026-01,88,2025-12,99
+OH,Pataskala,over 25 MW,5527,1982,,,,Spectrum,95.4,2026-01,46,2026-06,100
+OH,Piqua,over 25 MW,4118,2066,,,,Spectrum,87.8,2026-01,99,2026-06,99
+OH,Sunbury,over 25 MW,2895,789,,,,Spectrum,74.4,2026-01,73,2026-06,99
+OH,Trenton,over 25 MW,3594,927,,,,Spectrum,90.2,2026-01,72,2025-12,99
+OH,Upper Sandusky,ban,1909,575,,,,Spectrum,56,2026-12,96,2025-12,99
+OH,Urbana,ban,3020,887,,,,Spectrum,75,2026-01,86,2026-06,99
+ME,Brownfield,180 days,671,191,143,166,36,Spectrum,33,2026-01,,,
+ME,Eliot,180 days,2965,909,1126,393,63,Xfinity,0.9,2026-01,,,
+ME,Freedom,180 days,331,115,75,109,54,Direct Communications,63.7,2026-01,,,
+ME,North Berwick,25000 sq ft threshold,2114,582,692,339,63,Spectrum,95.3,2026-01,,,
+ME,Peru,180 days,578,182,280,190,36,Spectrum,93.5,2026-01,,,
+ME,Sabattus,180 days,1565,791,488,380,9,Spectrum,95.2,2026-01,,,
+ME,Wells,180 days,5818,1282,1679,813,63,Spectrum,95.5,2026-01,,,
+ME,Wiscasset,six months,1363,712,1119,400,33,Spectrum,84.5,2026-01,,,

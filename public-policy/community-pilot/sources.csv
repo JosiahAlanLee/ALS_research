@@ -1,0 +1,9 @@
+month,filename,sha256,url
+202510,202510.parquet,ae1f8bdd469a430e337b1e41cb18b9d299c02f317ad911e1fd2e81cf0da66724,https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20251001T000000Z/20251101T000000Z/downloads_by_country_city/data.parquet
+202511,202511.parquet,2f665cd90aeb3f689041a06f551645c8400d4a010118d83c3793e6f4624c7e9f,https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20251101T000000Z/20251201T000000Z/downloads_by_country_city/data.parquet
+202512,dec.parquet,e22a685c90579d5d7202afaf808b536d90bd0cc543b3523fa66abe312004203e,https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20251201T000000Z/20260101T000000Z/downloads_by_country_city/data.parquet
+202604,202604.parquet,bcdc991da4bfd6ec7dc9a1fdc949cac5f73d2e86f299e63c187d420a1433a0b4,https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20260401T000000Z/20260501T000000Z/downloads_by_country_city/data.parquet
+202605,202605.parquet,0a670342905a3d979fa3c8ba4cf0759878a0193e40174a15faf7cacd90da162c,https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20260501T000000Z/20260601T000000Z/downloads_by_country_city/data.parquet
+202606,202606.parquet,eb62d8d9965c77541dae6695b84952b1a4a45109655f69dc9bdd03ae6e18dea4,https://storage.googleapis.com/mlab-sandbox-iqb-us-central1/cache/v1/20260601T000000Z/20260701T000000Z/downloads_by_country_city/data.parquet
+2021Q4,fixed2021.pq,bf05041ef7054060e714a178df23b33ad60a69f8f51bfa21e708ba68d017a6b6,https://ookla-open-data.s3.us-west-2.amazonaws.com/parquet/performance/type=fixed/year=2021/quarter=4/2021-10-01_performance_fixed_tiles.parquet
+,counties.json,e540149b7525e71ee6b6cab6dea2a95205f11e0c3e7374d27a7c9c47ea96e8c0,https://raw.githubusercontent.com/plotly/datasets/master/geojson-counties-fips.json

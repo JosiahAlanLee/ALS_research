@@ -4,6 +4,10 @@
 
 **The strongest direct evidence concerns electricity, water and local quality of life.** Prior telecom failures could influence how credible residents find an infrastructure promise. The available surveys cannot tell us how often that happens. The link to nuclear siting is more indirect still.
 
+## Local evidence
+
+The [19-community pilot](community-pilot/README.md) compares data center votes against fiber availability, download speeds and latency. It also checks historic Maine nuclear votes and compares the Diablo Canyon host county with Los Angeles County using 2021 service data and a 2022 survey. The direction changes across sources and places. These comparisons do not establish that prior service failures caused distrust.
+
 ## What respondents actually said
 
 | Survey and population | Finding | What the question measures |
