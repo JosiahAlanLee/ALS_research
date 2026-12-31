@@ -8,6 +8,8 @@ We compared 19 communities that voted on data center restrictions on November 3,
 
 [Ohio approvals comparison](approvals/README.md) adds four municipalities. The two planning approvals and two tax agreements give different results, so the original voter sample stays separate.
 
+The [matched decision audit](matched/README.md) follows seven projects through review. The [lobbying and enforcement study](matched/influence.md) traces proposed amendments, enacted duties and remedies separately.
+
 ## Data center votes
 
 If poor connections predicted stronger opposition, higher download speeds and wider fiber coverage should accompany fewer votes for restrictions. Higher latency, meaning longer delays, should accompany more votes for restrictions. The table uses Spearman rank correlations, ranging from −1 to +1. A value near zero indicates little consistent ordering across places.

@@ -1,0 +1,12 @@
+id,place,project,month,body,stage,result,acres,mw_low,mw_high,mw_basis,local_property_tax,baseline,record
+E1,Edgerton,DAMAC,2026-06,commission,site_plan,deny,53.79,,,unknown,legacy,warehouse,https://edgertonks.org/damac-data-center/
+E2,Edgerton,DAMAC,2026-07,council,appeal,approve,53.79,,,unknown,legacy,warehouse,https://edgertonks.org/wp-content/uploads/Special-City-Council-Meeting-Packet-07.16.2026.pdf#page=12
+B1,Loudoun,Belmont,2024-03,board,rezoning,deny,111,,,unknown,unknown,by_right,https://www.loudoun.gov/ArchiveCenter/ViewFile/Item/13777
+B2,Loudoun,Belmont,2024-04,board,rezoning,approve,111,,,unknown,unknown,by_right,https://www.loudoun.gov/ArchiveCenter/ViewFile/Item/13812
+L1,Lansing,Deep Green,2025-12,commission,recommendation,against,~3,24,24,proposed,no_request,parking,https://www.wkar.org/wkar-news/2025-12-03/lansing-planners-leave-door-open-for-controversial-data-center
+L2,Lansing,Deep Green,2026-03,commission,recommendation,for,~3,24,24,proposed,no_request,parking,https://www.wkar.org/wkar-news/2026-03-04/lansing-planning-commission-recommends-approving-data-center-in-reversal
+M1,Massillon,Harsh,2026-10,commission,recommendation,for,9.8,40,40,facility,no_request,former_lab,https://www.aol.com/articles/property-rezoning-data-center-draws-123538000.html
+M2,Massillon,Harsh,2026-12,council,rezoning,deny,9.8,40,40,facility,no_request,former_lab,https://www.news5cleveland.com/news/local-news/oh-stark/massillon-city-council-unanimously-rejects-rezoning-for-proposed-data-center-near-washington-high-school
+P1,Pataskala,Aligned,2026-08,council,site_plan,deny,89,200,200,reported,none_proposed,industrial_park,https://newalbanygahannabeacon.com/articles/pataskala-unanimously-rejects-aligned-data-centers-proposal-mt9thi5t
+R1,Rossford,QLEVR,2026-11,commission,special_use,approve,28.01,15,16,facility,unknown,business_park,https://www.sent-trib.com/2026/11/13/rossford-commission-oks-zoning-for-data-center/
+N1,New Albany,Stack,2025-12,commission,site_plan,approve,16.79,,,unknown,unknown,business_park,https://newalbanyohio.org/wp-content/uploads/2026/04/Approved-Minutes-and-Appendix-26-0406-PC-Meeting.pdf#page=15
