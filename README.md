@@ -4,6 +4,19 @@
 
 This repository tracks the collision between frontier AI governance, U.S. electrical grid and nuclear power politics, third-party model safety evaluations, and biomedical research timelines entering the 120th U.S. Congress in 2027.
 
+## Research trackers
+
+Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-ledger.md) for candidate evidence, trial outcomes, funding and FDA decisions.
+
+| Policy and infrastructure | What to follow |
+| --- | --- |
+| [Federal legislation](legislation/federal-120th-congress.md) | Hearings, bill text and agency actions |
+| [State compute limits](legislation/state-compute-caps.md) | California proposals and research exemptions |
+| [METR and independent audits](evaluations/metr-and-audits.md) | Measurement limits and disclosures |
+| [Nuclear power and data centers](energy-and-grid/nuclear-and-datacenters.md) | Licensing, delivered power and ratepayer impacts |
+
+The original synthesis below preserves the December 2026 perspective. Treat its 2027 watchlist as questions for follow-up. Each tracker identifies the evidence reviewed and remaining gaps.
+
 ## 1. Structural Fault Lines Entering 2027
 
 By late 2026, U.S. technology and energy debates split across intersecting economic, scientific, and ideological pressures that no longer map cleanly onto traditional left-right party coalitions:
