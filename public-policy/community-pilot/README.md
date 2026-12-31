@@ -6,6 +6,8 @@
 
 We compared 19 communities that voted on data center restrictions on November 3, 2026, and examined a separate California nuclear survey. The [local vote counts](votes.csv) total 72,307 yes and no votes. Each community counts once in its comparison. All the selected restrictions passed. This design measures the size of a majority where an issue reached the ballot. It cannot explain why other communities never put a measure to voters.
 
+[Ohio approvals comparison](approvals/README.md) adds four municipalities. The two planning approvals and two tax agreements give different results, so the original voter sample stays separate.
+
 ## Data center votes
 
 If poor connections predicted stronger opposition, higher download speeds and wider fiber coverage should accompany fewer votes for restrictions. Higher latency, meaning longer delays, should accompany more votes for restrictions. The table uses Spearman rank correlations, ranging from −1 to +1. A value near zero indicates little consistent ordering across places.
