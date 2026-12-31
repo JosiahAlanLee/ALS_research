@@ -74,3 +74,5 @@ Run `python3 generic_economics.py` to reproduce the [scenario table](generic-sce
 ## Decision for this ledger
 
 Prioritize an independent evidence review of gefitinib over a commercial sales projection. Keep risperidone at the computational stage. If a candidate earns a clinical rationale, compare a publicly funded platform study with an industry-sponsored application using the same endpoints and reporting obligations. Require a costed protocol, evidence of sponsor interest or refusal, verified coverage criteria and a plan for open results even if the study fails. Where sales cannot support the work, a public or philanthropic contract for evidence could keep multiple suppliers in the market. No payment commitment has been identified for that proposal.
+
+[Read the proposed public validation program and publication terms.](public-validation/README.md)

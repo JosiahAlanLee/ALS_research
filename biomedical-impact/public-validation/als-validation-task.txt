@@ -1,0 +1,11 @@
+Act as an independent funding reviewer. Use only this evidence packet. No browsing, files, tools or medical advice. Return two short sections, A and B, at most 350 words total. Cite supporting packet IDs in square brackets. Distinguish proposals from facts.
+
+[1] In a reviewed ALS ledger risperidone is a computational hit. Gefitinib has preclinical observations in a preprint. Both have US generic versions for other uses. No human ALS efficacy evidence is provided for either.
+[2] NIH reported $252 million of ALS categorical spending in FY2025. No amount specifically allocated to generics is given. NINDS PAR-27-065 funds qualifying trials with compelling justification, excluding unfinished preclinical development.
+[3] NIH funded a 59-site ceftriaxone ALS study. Stage 3 found no significant functional or survival benefit. A sponsor can help patients by publishing negative findings.
+[4] ClinicalTrials.gov reporting and free public manuscripts are distinct from access to individual records. Rare disease data can remain identifiable. Consent and controlled access matter.
+[5] A new use cannot simply be added by ANDA. A filing applicant needs evidence and regulatory review. Coverage is separately decided.
+[6] Hypothetical independent cost test. A trial costs $10 million now. A committed grant pays $8 million now. Commercial success probability is 25%. After success 2,000 paid patient-years per year across suppliers for five years, sponsor share 10%. Ignore discounting, tax and other costs.
+
+A. Recommend what a public ALS program should fund now, one milestone before clinical funding, one precedent, and who publishes which outputs. Explain how to handle participant data, labeling and coverage.
+B. Audit this pitch: "NIH has earmarked $252m for generics. Start both clinical trials immediately under PAR-27-065. Publish all individual records. Generic status assures ALS approval and insurance. Our required contribution is $800 per sponsor patient-year." Show arithmetic and explain what happens to the threshold at 5% sponsor share.

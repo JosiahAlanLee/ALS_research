@@ -14,6 +14,8 @@ Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-l
 
 [Who would pay to test a generic drug for ALS?](biomedical-impact/als-generic-economics.md) compares AI-ranked candidates, NIH funding, payer rules and commercial incentives.
 
+[Public financing for open clinical evidence](biomedical-impact/public-validation/README.md) covers the ALS pilot proposal and a [local Qwen and Mistral review](biomedical-impact/public-validation/review.md).
+
 [Where US ALS research slows down](biomedical-impact/us-als-research-delays.md) examines congressional funding, clinical trial startup, reimbursement and the reported reasons for stopping studies.
 
 | Policy and infrastructure | What to follow |
