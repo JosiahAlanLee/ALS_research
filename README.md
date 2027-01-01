@@ -18,6 +18,8 @@ Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-l
 
 [Where ALS research loses time](biomedical-impact/translation-source-review.md) checks eligibility, program timing and evidence of compute access.
 
+[ALS discovery projects](biomedical-impact/discovery-traces/README.md) follows 20 award teams and 12 case histories from funding to enrollment. See also [biomedical machine learning in China](biomedical-impact/discovery-traces/china-teams.md).
+
 [Public financing for open clinical evidence](biomedical-impact/public-validation/README.md) covers the ALS pilot proposal and a [local Qwen and Mistral review](biomedical-impact/public-validation/review.md).
 
 [Where US ALS research slows down](biomedical-impact/us-als-research-delays.md) examines congressional funding, clinical trial startup, reimbursement and the reported reasons for stopping studies.

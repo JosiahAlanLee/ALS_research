@@ -1,6 +1,6 @@
 # AI drug discovery ledger for ALS
 
-[Repository overview](../README.md) · Evidence reviewed 2026-12-31 · Registry census and selected research reports
+[Repository overview](../README.md) · Evidence reviewed 2026-12-31 · Registry census and selected research reports · [From funding to enrollment](discovery-traces/README.md)
 
 **[Browse all matching active ALS drug, biological and genetic trials](active-als-trials.md)** · [Search criteria and weekly checks](registry.md)
 

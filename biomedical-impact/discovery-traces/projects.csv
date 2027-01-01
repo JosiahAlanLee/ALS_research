@@ -1,0 +1,13 @@
+id,project,group,funding,compute,validation,trial_links,enrollment_evidence,unresolved
+RX,RxFM,proposal,finalist,planned,unknown,,unknown,Azure award notice and first dated usage
+IBM,Barrow and IBM Watson,discovery,study_support,used,internal,,unknown,Independent follow-up tied to the same ranked output
+RIS,Risperidone,discovery,unknown,analysis,unknown,,unknown,Project budget and independent evaluation
+GEF,Gefitinib,discovery,unknown,analysis,internal,,unknown,External replication and ALS-specific trial link
+BEN,BEN-34712,discovery,unknown,analysis,collaboration,,unknown,Separate validation and linked clinical registration
+FB,FB1006,discovery,partnership,program_use,collaboration,NCT05923905,company_report,Updated count and results plus candidate-specific compute
+VRG,VRG50635,discovery,company_round,used,related_target,NCT06215755,registry_actual,Independent verification of the candidate and public results tables
+PRO,Prosetin,trial_analysis,study_support,planned,related_target,NCT05279755,company_subset,Clinical analysis output and final ALS-specific count
+LIT,Lithium broad ALS,clinical_comparator,study_support,observational,independent_test,ISRCTN83178718,paper_randomized,Separate broad ALS evidence from subsequent subgroup hypothesis
+MAG,Lithium subgroup,clinical_comparator,study_support,reanalysis,prospective_test,NCT06008249,registry_actual,Results tables and detailed analysis of the stopped trial
+RAG,RAG-17,clinical_comparator,study_support,unknown,internal,NCT05903690 NCT06556394 NCT07077668,registry_actual,Confirmed later trial count and extension overlap
+SNUG,SNUG01,clinical_comparator,company_round,unknown,unknown,NCT06645197 NCT07169175,unlinked_company,Reconcile company report with registered cohorts before attribution

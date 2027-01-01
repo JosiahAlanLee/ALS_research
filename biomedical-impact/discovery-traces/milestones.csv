@@ -1,0 +1,38 @@
+id,evidence_date,stage,observation,source
+RX,undated,funding,Microsoft names Mark Albers among NAIRR Azure finalists. The proposal describes planned work only.,https://www.microsoft.com/en-us/research/project/national-ai-research-resource-nairr-pilot/research-inspiration/
+IBM,2016-12-14,compute,Joint announcement reports completed work using a hosted Watson service. No hours or price disclosed.,https://www.prnewswire.com/news-releases/barrow-identifies-new-genes-responsible-for-als-using-ibm-watson-health-300378211.html
+IBM,2017-01-12,compute,Barrow also documents its use of the service. It is a participating center.,https://www.barrowneuro.org/about/news-and-articles/in-the-news/als-association-recognizes-barrow-ibm-watson-health-discovery/
+IBM,2017,funding,Publication acknowledges support including NIH NS061867 and NS085207 and ALS Association 16-IIP-278 and 17-IIP-349. Award start dates and shares unknown.,https://pubmed.ncbi.nlm.nih.gov/29134320/
+IBM,2017,validation,The discovery group reported follow-up measurements. No separate clinical validation established.,https://pubmed.ncbi.nlm.nih.gov/29134320/
+RIS,2025-07-31,compute,Published computational prioritization. Provider and project award unresolved.,https://pubmed.ncbi.nlm.nih.gov/40745959/
+GEF,2025-03-10,validation,The same preprint reports computational prioritization and nonclinical follow-up. No external clinical replication inferred.,https://www.biorxiv.org/content/10.1101/2025.03.06.641147v1
+BEN,2023-06-05,validation,Sheffield reports work in partnership with BenevolentAI and planned preparatory studies. A second institution can still be part of the discovery team.,https://sheffield.ac.uk/neuroscience-institute/news/benevolentai-progresses-ben-34712-potential-treatment-als-ind-enabling-studies
+FB,2021-08,funding,Partnership of Insilico and 4B reported retrospectively in February 2024. Financing amount and first disbursement unknown.,https://company.cnstock.com/company/scp_gsxw/202402/5197139.htm
+FB,2022-07,compute,NVIDIA reports GPU use for the broader PandaOmics ALS research. No candidate-specific usage log.,https://developer.nvidia.com/blog/insilico-medicine-identifies-therapeutic-targets-for-als-with-ai/
+FB,2022,validation,Both partners appear in the underlying program paper. Its checks do not establish independent replication of FB1006.,https://pubmed.ncbi.nlm.nih.gov/35837482/
+FB,2024-02,enrollment,Company release reports 64 enrolled. The registry also says 64 but labels the value estimated.,https://firstwordpharma.com/story/5831510
+FB,2024-02-29,enrollment,Chinese report repeats the completion announcement. This is the same trial.,https://company.cnstock.com/company/scp_gsxw/202402/5197139.htm
+VRG,2021-12-16,funding,USD 98 million Series B for Verge overall. Allocation to this program unknown.,https://www.agentcapital.com/2021/12/verge-genomics-secures-98-million-in-new-financing/
+VRG,2026,funding,Verge funded the earlier healthy-participant study. Exclude these volunteers from the ALS enrollment count.,https://doi.org/10.1111/cts.70805
+VRG,2026,compute,Sponsor retrospectively identifies CONVERGE use for the original prioritization. Service cost and dates unavailable.,https://www.vergelabs.blog/p/what-we-learned-from-the-trial-of
+VRG,2026,validation,Sponsor cites similar external observations at target level. Those observations do not replicate the clinical candidate.,https://www.vergelabs.blog/p/what-we-learned-from-the-trial-of
+VRG,2026,enrollment,Conference abstract reports 50 initiated treatment. Do not add to 54 enrolled.,https://index.mirasmart.com/AAN2026/PDFfiles/AAN2026-003396.html
+PRO,2019-10-29,funding,Project ALS reports funding further development following academic discovery at Columbia.,https://projectals.org/project-als-introduces-prosetin/
+PRO,2022-02-16,funding,USD 5.1 million seed financing at company launch. Company-wide amount.,https://projenx.com/projenx-launches-to-advance-novel-targeted-therapies-for-als-and-other-brain-diseases/
+PRO,2022-03-01,enrollment,Announcement of first person dosed. Initial parts involved healthy volunteers.,https://projenx.com/projenx-announces-first-person-dosed-in-phase-1-study-of-prosetin/
+PRO,2024-06-20,funding,ALS Association USD 1 million Hoffman award for Part 1c. Healthy-volunteer portions already completed.,https://projenx.com/projenx-announces-receipt-of-1m-hoffman-als-clinical-trial-award-from-the-als-association/
+PRO,2024-09-26,compute,Unlearn collaboration announced to augment clinical analysis. No delivered analysis or AI discovery inferred.,https://projenx.com/projenx-and-unlearn-announce-partnership-to-augment-als-clinical-trial-pro-101-with-digital-twin-model/
+PRO,2026-06-16,enrollment,ProJenX reports 41 ALS participants in the multidose portion. Prior related research mentioned. The registry estimate covers a broader population.,https://projenx.com/projenx-announces-a-development-update-for-prosetin-a-first-in-class-cns-penetrant-map4k-inhibitor/
+LIT,2008,validation,Original small Italian clinical report generated the broad claim tested by subsequent teams.,https://pubmed.ncbi.nlm.nih.gov/18250315/
+LIT,2008-11-03,funding,King's reports MND Association funding intention for a new trial after the Italian report.,https://www.kcl.ac.uk/archive/news/ioppn/records/2008/11november/lithium-and-mnd
+LIT,2009,sponsor,UK trial register lists King's College London and MND Association funding reference Leigh/Jul08/RF/6345.,https://www.isrctn.com/ISRCTN83178718
+LIT,2011,compute,Observational comparison reused self-reported records. It was a separate analysis while randomized research was underway.,https://pubmed.ncbi.nlm.nih.gov/21516084/
+LIT,2013,validation,Independent LiCALS test randomized 214 of 243 screened during 2009–11 and found no evidence of survival benefit.,https://pubmed.ncbi.nlm.nih.gov/23453347/
+MAG,2017,compute,Reanalysis of three earlier trials suggested a subgroup hypothesis. Reuse of clinical data is not new enrollment.,https://pubmed.ncbi.nlm.nih.gov/28978660/
+MAG,2022,funding,Protocol names public and charitable support including MNDA and FightMND. This is the disclosure year.,https://link.springer.com/article/10.1186/s13063-022-06906-5
+MAG,2025-10-13,validation,TRICALS reported termination after interim analysis showed no survival benefit. The subgroup study had 88 participants.,https://www.tricals.org/news/magnet-lithium-study-discontinued-after-interim-analysis?nav_context=0
+RAG,2026,funding,First-in-human paper names Chinese public grants including NSFC 82425101 and company support HX-A-2023004. No allocation totals inferred.,https://www.nature.com/articles/s41591-026-04491-7
+RAG,2026,enrollment,The paper identifies six people enrolled in 2023 under NCT05903690. A paper on the original cohort is not an independent replication.,https://www.nature.com/articles/s41591-026-04491-7
+RAG,2026-08-06,enrollment,Ractigen says enrollment and initial dosing finished in the phase II portion of NCT06556394. Do not convert the register's target into an observed number.,https://www.ractigen.com/ractigen-therapeutics-announces-completion-of-enrollment-and-first-dosing-in-phase-ii-clinical-trial-of-rag-17-for-sod1-als/
+SNUG,2024-08-01,funding,SineuGene reported nearly CNY 100 million in company financing primarily intended to advance the SNUG01 submission.,https://www.sineugene.com/ndetail/59.html
+SNUG,2024-09-18,enrollment,Company reported six participants in a hospital study. No NCT identifier in the release. Count held outside registered cohorts.,https://www.sineugene.com/ndetail/61.html
