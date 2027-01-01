@@ -1,6 +1,6 @@
 # Cryptocurrency, AI advocacy and congressional campaigns
 
-31 December 2026 · [Congressional AI policy work](../briefings/README.md) · [Prior nonprofit work](../reporting/README.md) · [California advocacy](../sb53/README.md) · [Federal committees](../finance/README.md)
+31 December 2026 · [Cryptocurrency funding ledger](origins/README.md) · [Congressional AI policy work](../briefings/README.md) · [Prior nonprofit work](../reporting/README.md) · [California advocacy](../sb53/README.md) · [Federal committees](../finance/README.md)
 
 **Vitalik Buterin gave the Future of Life Institute (FLI) Shiba Inu tokens in 2021.** The institute reported one SHIB gift valued at **$665,882,523**. The donation helped establish a continuing source of funding for AI policy work. We found evidence that two congressional bills drew on material FLI published. We found no transaction tracing those tokens or their proceeds to the campaigns of Bernie Sanders, Elizabeth Warren or Alexandria Ocasio-Cortez.
 

@@ -1,0 +1,13 @@
+recipient,year,object_id,status,group,description,item_count,usd,valuation
+Center for Applied Rationality,2024,202532349349300043,explicit,OtherNonCashContriTableGrp,CRYPTOCURRENCY,4,130306,FMV
+GiveDirectly,2024,202523109349303682,explicit,OtherNonCashContriTableGrp,CRYPTO CURRENCY,10,3209182,FMV
+GiveDirectly,2025,202633029349302863,explicit,OtherNonCashContriTableGrp,CRYPTO CURRENCY,9,135747,SALE PRICE
+GiveWell (The Clear Fund),2024,202523189349307757,explicit,OtherNonCashContriTableGrp,CRYPTOCURRENCY,444,847530,FMV
+GiveWell (The Clear Fund),2025,202603179349311000,explicit,OtherNonCashContriTableGrp,CRYPTOCURRENCY,217,2100582,FMV
+Giving What We Can USA,2025,202643209349307749,explicit,OtherNonCashContriTableGrp,CRYPTOCURRENCY,18,265144,FAIR MARKET VALUE
+MIRI,2025,202603139349306375,explicit,OtherNonCashContriTableGrp,CRYPTO DONATIONS (ETH),1,365176,FMV
+Manifold for Charity,2024,202533209349300258,method_only,SecuritiesMiscellaneousGrp,,1,185118,Fair market value based on publicly available cryptocurrency exchange rates on the date of receipt
+Manifold for Charity,2024,202533209349300258,method_only,SecuritiesPubliclyTradedGrp,,1,129618,Fair market value based on publicly available cryptocurrency exchange rates on the date of receipt
+Manifold for Charity,2025,202623219349302467,explicit,OtherNonCashContriTableGrp,cryptocurrency - ETH,1,202124,Coinbase price on date of receipt
+Manifold for Charity,2025,202623219349302467,explicit,OtherNonCashContriTableGrp,cryptocurrency - MKR,1,105558,Coinbase price on date of receipt
+Manifold for Charity,2025,202623219349302467,explicit,OtherNonCashContriTableGrp,cryptocurrency - USDC,5,118126,Coinbase price on date of receipt

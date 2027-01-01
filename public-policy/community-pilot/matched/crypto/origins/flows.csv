@@ -1,0 +1,49 @@
+id,period,source,via,recipient,status,asset_received,units,value,upper_value,currency,basis,origin_evidence,related_id,sources,note
+shib,2021,Vitalik Buterin,SHIB developers gifted tokens to Buterin,Future of Life Institute,receipt,SHIB,,665882523,,USD,tax_value,token_windfall,,fli flifile vital shib,FLI names the donor. Schedule M identifies one SHIB contribution. No inference of Ethereum trading profits.
+shibprogram,2021,Future of Life Institute,,Existential risk grant program,announcement,unknown,,25000000,,USD,program_budget,crypto_backed_program,shib,fprog,FLI credited Buterin and the SHIB community. Neither a second inflow nor proof of disbursement.
+m17anon,2017-05-30,Anonymous Ethereum investor,,MIRI,receipt,ETH,5000,1007149,,USD,tax_value,investor_only,,m17s m17 m18,The later identity crosswalk conflicts. No attribution across years.
+m17v,2017-12-27,Vitalik Buterin,,MIRI,receipt,ETH,1000,763970,,USD,tax_value,founder_only,,m17 m17s,MIRI names the donor and amount. Date and units matched by value in Schedule B.
+m17c,2017-12-10,Christian Calderon,,MIRI,receipt,BTC,26.2,367575,,USD,tax_value,unknown,,m17 m17b m17s,Bitcoin and donor confirmed by MIRI. Date and units matched by value.
+m17m,2017-12,Marius van Voorden,,MIRI,receipt,crypto_unspecified,,59251,,USD,recipient_value,investor_only,,m17 m17b,MIRI calls him an early bitcoin investor. Token for this gift unspecified.
+m17match,2017-12,Dan Smith and Tom Crowley and Martin Crowley,Matching Challenge,MIRI,match,crypto_unspecified,,300000,,USD,joint_match,unknown,,m17,One joint match. Do not split equally or add to matching credits.
+m18,2018,Anonymous Ethereum investor 2,Rethink Charity Forward,MIRI,receipt,unknown,,1020000,,USD,rounded,investor_only,,m18 mconf m21,Payment asset undisclosed. MIRI's retrospective and original announcements conflict about the earlier identity of the 2021 MKR donor.
+m18eth,2018-11,64 qualifying gifts,WeTrust Spring,MIRI,campaign,ETH,147.751,,,,before_match,unknown,,mmatch,The combined dollar figure includes the match so it is omitted.
+m19,2019,Undisclosed,,MIRI,aggregate,crypto_unspecified,,233448,,USD,audit,unknown,,m20,Audit note D comparative year.
+m20,2020,Undisclosed,,MIRI,aggregate,crypto_unspecified,,15666,,USD,audit,unknown,,m20,Audit note D current year.
+m21m,2021-05-04,Anonymous cryptocurrency investor,,MIRI,receipt,MKR,3001,16090188,,USD,tax_value,investor_only,,m21s m21 mconf,No supported name or reliable cross-year identity.
+m21sale,2021,MIRI,Alameda Research bought an unspecified portion,MIRI,liquidation,unknown,,15592829,,USD,sale_proceeds,token_sale,m21m,m21 mal,Total proceeds from the same gift. Do not treat Alameda as original donor or buyer of the entire amount.
+m21v,2021-05-12,Vitalik Buterin,,MIRI,receipt,ETH,1050,4378159,,USD,tax_value,founder_only,,m21 m21s,Separate from SHIB at FLI.
+m25,2025,Undisclosed,,MIRI,receipt,ETH,,365176,,USD,tax_value,unknown,,m25,Already in the 2025 panel. One contribution does not mean one ETH.
+alameda,multiple,Alameda Research,,MIRI,credit,unknown,,132226,,USD,contributor_credit,business_link,,mtop,Cumulative credit may reflect matching. Separate from role as token buyer.
+gw17,2017,Multiple donors,,GiveWell,aggregate,BTC,,290000,,USD,over,unknown,,gw17,Strict lower bound.
+pine,2017 announcement,Pseudonymous Bitcoin holder,Pineapple Fund,GiveDirectly,reported_gift,BTC,,5000000,,USD,rounded,bitcoin_wealth,,pine gd,Contemporary coverage describes the commitment. Later philanthropy account reports donation. No exact units or receipt date assigned.
+jack,2021-03,Jack Dorsey,First tweet NFT sale to Sina Estavi then conversion to BTC,GiveDirectly Africa response,reported_gift,BTC,50.8751669,2778292.86,,USD,press_value,nft_proceeds,,jack,Gift amount differs from auction price. Buyer is not the charitable donor.
+ea,2017 to 2021-11,Multiple donors,EA Funds,Multiple recipients,platform,crypto_unspecified,,17000000,,USD,over,unknown,,eaf cea,Processing total can overlap EV and beneficiary disclosures.
+ev,2020-01 to 2024-06,Multiple donors,,Effective Ventures US,aggregate,crypto_unspecified,,21471506,,USD,five_periods,unknown,,evpanel,US only. Mixed sales price and fair value.
+ev2,2023-11-16,Contributor 2 in FY2024 Schedule B,,Effective Ventures US,receipt,crypto_unspecified,,1129793,,USD,tax_value,unknown,ev,evgift,Already within period. No name or documented connection to repayment.
+ftxev,2022,FTX and FTX Foundation,,Effective Ventures UK and US,aggregate,unknown,,26786503,,USD,reported_combined,business_link,,fund,EV reports equivalent amount returned. No allocation of substitute financing.
+ftxgw,2022-02,FTX Foundation,,GiveWell,receipt,unknown,,1500000,,USD,recipient_value,business_link,,gw22,Regranted in full during May 2022 for global health. No operations share.
+ftxman,2022,FTX Future Fund,Manifold Markets per Recovery Trust,Manifund per CEO,aggregate,unknown,,508000,,USD,management_total,business_link,,ftxman court,Settlement offer of the same amount. Do not count again or infer collection.
+man500,2022-08-08,FTX Foundation,,Manifold Markets,alleged_transfer,unknown,,500000,,USD,court_pleading,business_link,ftxman,court,For Manifold for Charity per Recovery Trust paragraph 33. Date approximate.
+man8,2022-10-26,FTX Foundation,,Manifold Markets,alleged_transfer,unknown,,8000,,USD,court_pleading,business_link,ftxman,court,Forecasting tournament prizes per pleading. Date approximate.
+manlist,undated worksheet,Manifund,,Listed beneficiaries,allocation,unknown,,431979,,USD,worksheet_total,business_link,ftxman,sheet ftxman,Reported sheet total. Scope and cut-off may differ from gross receipts.
+manpaid,2024-07-30,Manifund,,Multiple recipients,reported_subtotal,unknown,,317789,,USD,worksheet_donated,business_link,manlist,sheet,Dated subtotal. No row-by-row payment status inferred.
+mangw,undated worksheet,Manifund,,GiveWell,allocation,unknown,,60820,,USD,worksheet_row,business_link,manlist,sheet,Row 4
+manlt,undated worksheet,Manifund,,EA Funds Long Term Future Fund,allocation,unknown,,37877,,USD,worksheet_row,business_link,manlist,sheet,Row 5
+manrp,undated worksheet,Manifund,,Rethink Priorities,allocation,unknown,,26744,,USD,worksheet_row,business_link,manlist,sheet,Row 6
+mangd,undated worksheet,Manifund,,GiveDirectly,allocation,unknown,,11105,,USD,worksheet_row,business_link,manlist,sheet,Row 13
+manmi,undated worksheet,Manifund,,MIRI,allocation,unknown,,10515,,USD,worksheet_row,business_link,manlist,sheet,Row 14
+manai,undated worksheet,Manifund,MIRI named for receipt,AI Impacts,allocation,unknown,,5469,,USD,worksheet_row,business_link,manlist,sheet,Row 16. Do not infer a distinct paid MIRI grant.
+sff,2019,Jaan Tallinn,BERI Organizational Grants Program to donor-advised fund at Silicon Valley Community Foundation,Survival and Flourishing Fund,seed,unknown,,2000000,,USD,approximate,holder_only,,sff beri tallinn,His 2020 account of crypto holdings cannot trace the 2019 grant.
+jed20,2020 H2,Jed McCaleb,SFF,Recommended projects,recommendation,unknown,,250000,,USD,round_sum,founder_only,,sff20 xrp,Five recommendations. No traced XRP payment.
+jed21a,2021 H1,Jed McCaleb,SFF,Recommended projects,recommendation,unknown,,250000,,USD,round_sum,founder_only,,sff21a xrp,Seven recommendations including AI Impacts via MIRI.
+jed21b,2021 H2,Jed McCaleb,SFF,BERI for CHAI,recommendation,unknown,,250000,,USD,round_sum,founder_only,,sff21b xrp,One recommendation. No confirmation of settlement.
+sffman,2024,Jaan Tallinn,SFF via Manifold for Charity,Manifund,recommendation,unknown,,90000,,USD,round_value,holder_only,,sff24 tallinn,Excess of 60000 previously distributed is flagged in the table. Do not count as fresh cash.
+lightv,2023,Vitalik Buterin,,Lightcone Infrastructure,receipt,unknown,,1000000,,USD,recipient_value,founder_only,,light m17,Operating support acknowledged by recipient. No evidence identifying ETH or SHIB.
+lightj,2023,Jed McCaleb,,Lightcone Infrastructure,receipt,unknown,,1000000,,USD,recipient_value,founder_only,,light xrp,XRP holdings and sales documented separately. No link to specific gift.
+delo,2019 announcement,Ben Delo,Open Philanthropy,Longtermist grantmaking,plan,unknown,,5000000,,USD,approximate_annual,founder_only,,op,Initial scale of proposed co-funding. Do not multiply by years.
+coin,2023-12,GiveCrypto,Coinbase,GiveDirectly and Brink,announcement,unknown,,,,,unspecified,business_link,,wind,Remainder pledged to two recipients. No split inferred.
+hoursd,before 2020,Ben Delo,,"80,000 Hours",band,unknown,,400000,1000000,GBP,lifetime_band,founder_only,,hours op,Upper end 1000000. No direct transfer currency stated.
+hoursa,2018 and 2019,Alameda Research,,"80,000 Hours",band,unknown,,50000,100000,GBP,lifetime_band,business_link,,hours,Upper end 100000. No breakdown by year.
+hourst,through 2024,Jaan Tallinn,,"80,000 Hours",band,unknown,,100000,400000,GBP,lifetime_band,holder_only,,hours tallinn,Upper end 400000. Mixed years including before 2017.
+hourss,before 2017,Sam Bankman-Fried,,"80,000 Hours",band,unknown,,100000,400000,GBP,lifetime_band,predates_business,,hours sec,Upper end 400000. Predates Alameda and FTX. Excluded from exchange funding.
