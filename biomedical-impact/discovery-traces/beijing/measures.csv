@@ -1,0 +1,24 @@
+key,institution,item,value,unit,meaning,source
+TI1,Tiantan,intracerebral hemorrhage,10000000,CNY,municipal award,https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202412/t20241205_3957200.html
+TI2,Tiantan,glioma,10000000,CNY,municipal award,https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202412/t20241205_3957200.html
+PK1,PUTH,reproductive health,10000000,CNY,municipal award,https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202411/t20241116_3942645.html
+PK2,PUTH,cardiovascular kidney metabolic disease,10000000,CNY,municipal award,https://wjw.beijing.gov.cn/xwzx_20031/jcdt/202411/t20241116_3942645.html
+CTMS,Tiantan,trial management systems,939000,CNY,procurement award,https://bjtth.cn/Html/News/Articles/215041.html
+ALS,PUTH,cumulative team funding to report in 2020,20000000,CNY,strict lower bound,https://www.puh3.net.cn/sjnk/info/1381/7261.htm
+MATCH,PUTH,standard matching per eligible project,1000000,CNY,2023 ceiling,https://www.puh3.net.cn/__local/1/93/EB/E40835C9F4ED875660C8A8897E8_EE4854C4_10E672.pdf?e=.pdf
+FEE,PUTH,departmental fee on horizontal projects,5,percent,2023 guidance,https://www.puh3.net.cn/__local/1/93/EB/E40835C9F4ED875660C8A8897E8_EE4854C4_10E672.pdf?e=.pdf
+CITY1,Beijing,IIT share of disposable income,2,percent,recommended floor alternative 1,https://wjw.beijing.gov.cn/zwgk_20040/qt/202312/t20231212_3496660.html
+CITY2,Beijing,IIT share of technical and translation service revenue,10,percent,recommended floor alternative 2,https://wjw.beijing.gov.cn/zwgk_20040/qt/202312/t20231212_3496660.html
+PART,Beijing,joint validation share of selected district assistance,20,percent,policy allocation,https://wjw.beijing.gov.cn/zwgk_20040/ghjh1/202305/t20230523_3110497.html
+APP,PUTH,submission to internal approval,7.03,working days,2022 mean,https://www.puh3.net.cn/ywlcsyjg/info/1013/1041.htm
+FORM,PUTH,contract finalization using template,10.6,working days,2022 mean,https://www.puh3.net.cn/ywlcsyjg/info/1013/1041.htm
+OTHER,PUTH,contract finalization without template,17.2,working days,2022 mean,https://www.puh3.net.cn/ywlcsyjg/info/1013/1041.htm
+OPEN,PUTH,internal approval to startup,59,calendar days,supported lead projects only,https://www.puh3.net.cn/ywlcsyjg/info/1013/1041.htm
+SITES,PUTH,CHALSR sites,88,hospitals,plan,https://pmc.ncbi.nlm.nih.gov/articles/PMC7722390/
+RATE,PUTH,CHALSR annual per hospital,18,participants,assumption,https://pmc.ncbi.nlm.nih.gov/articles/PMC7722390/
+YEARS,PUTH,CHALSR recruitment,3,years,plan,https://pmc.ncbi.nlm.nih.gov/articles/PMC7722390/
+GBE,Tiantan,GOLDEN BRIDGE II enrolled,21689,participants,reported,https://www.bmj.com/content/392/bmj-2025-085810
+GBW,Tiantan,GOLDEN BRIDGE II early withdrawals,86,participants,reported,https://www.bmj.com/content/392/bmj-2025-085810
+GBA,Tiantan,GOLDEN BRIDGE II analysis,21603,participants,reported,https://www.bmj.com/content/392/bmj-2025-085810
+GBF,Tiantan,GOLDEN BRIDGE II three month follow up,21559,participants,reported,https://www.bmj.com/content/392/bmj-2025-085810
+TBN,PUTH,TBN randomized,155,participants,reported,https://jamanetwork.com/journals/jamanetworkopen/fullarticle/2830555

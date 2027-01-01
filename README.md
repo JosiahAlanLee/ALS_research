@@ -1,39 +1,79 @@
 # AI Pacing, Nuclear Baseload, and Biomedical Urgency: 2026 Policy & Research Tracker
 
-*Baseline snapshot: December 31, 2026*
+*Research guide updated 31 December 2026. The ALS registry snapshot is dated 29 December 2026.*
 
-This repository tracks the collision between frontier AI governance, U.S. electrical grid and nuclear power politics, third-party model safety evaluations, and biomedical research timelines entering the 120th U.S. Congress in 2027.
+This project asks **who gets the resources to test a scientific claim, who gets heard when policy is made, and who pays when infrastructure expands**. ALS is the clinical case study. Follow a candidate from a discovery award to a trial, then check which decisions the evidence can explain.
+
+**Start with one question**
+
+| I want to know… | Read first |
+| --- | --- |
+| How do hospitals keep trials running between grants? | [Beijing Tiantan and Peking University Third Hospital](biomedical-impact/discovery-traces/beijing/README.md) |
+| Where does ALS research lose time? | [20 discovery teams and 12 project histories](biomedical-impact/discovery-traces/README.md) |
+| Who would pay to test a low-cost treatment? | [The public validation proposal](biomedical-impact/public-validation/README.md) |
+| Who gets to speak for AI research? | [Congressional witnesses](public-policy/community-pilot/matched/briefings/hearings/qualifications/recheck/README.md) and [medical AI advisers](biomedical-impact/medical-ml/selection/README.md) |
+| Where did the advocacy money come from? | [Cryptocurrency and donor records](public-policy/community-pilot/matched/crypto/origins/README.md) |
+| Do earlier service failures explain local opposition? | [Community service histories](public-policy/community-pilot/service-history/README.md) and [planning decisions](public-policy/community-pilot/matched/README.md) |
 
 ## Research trackers
 
-**[Who gets reliable service when infrastructure expands?](communications-infrastructure/README.md)** This research brief traces US telecom regulation and service quality, examines [why communities oppose data centers](public-policy/infrastructure-trust.md) and compares [two nuclear power agreements](energy-and-grid/hyperscaler-power-agreements.md). It also asks [how public research teams obtain compute](public-policy/scientific-compute-access.md).
+[ALS and clinical trials](#als-and-clinical-trials) · [Expert selection](#expert-selection) · [Political funding](#political-funding) · [Infrastructure](#infrastructure) · [Original overview](#original-overview)
 
-Browse [active and planned ALS drug, biological and genetic trials](biomedical-impact/active-als-trials.md) by recruitment status, phase and intervention. The [weekly comparison tools](biomedical-impact/registry.md) also watch closed studies for newly posted results.
+### ALS and clinical trials
 
-Start with the [ALS drug discovery ledger](biomedical-impact/ai-drug-discovery-ledger.md) for candidate evidence, trial outcomes, funding and FDA decisions.
+**The gap between discovery and a funded trial.** The [candidate ledger](biomedical-impact/ai-drug-discovery-ledger.md) distinguishes computational predictions from clinical results. The [discovery study](biomedical-impact/discovery-traces/README.md) follows £2 million in announced first-round awards to 20 teams. It found evidence of data access for some teams. The available records cannot establish how much prize-funded compute they used or whether a shortage delayed a trial.
 
-[Who would pay to test a generic drug for ALS?](biomedical-impact/als-generic-economics.md) compares AI-ranked candidates, NIH funding, payer rules and commercial incentives.
+- **Look up a study.** The [trial list](biomedical-impact/active-als-trials.md) recorded 70 active studies, including 39 recruiting, and another 30 yet to recruit. [Weekly checks](biomedical-impact/registry.md) also monitor closed studies for new results. Check the individual record for current status.
+- **Compare hospital systems.** [Two Beijing hospitals](biomedical-impact/discovery-traces/beijing/README.md) combine public grants, standing research services and company partnerships. Peking University Third Hospital reported a 6.6-working-day gap in contract finalization with and without templates. Time to first enrollment remains unknown. The [US–China comparison](biomedical-impact/discovery-traces/comparison.md) explains which regulatory deadlines can be compared. The [Chinese biomedical ML profiles](biomedical-impact/discovery-traces/china-teams.md) distinguish technical work from evidence of patient benefit.
+- **Find the delay.** [US research delays](biomedical-impact/us-als-research-delays.md) covers financing, site startup and reimbursement. The [timing review](biomedical-impact/translation-source-review.md) explains why approval of a protocol amendment, the opening of a trial site and first enrollment need separate dates.
+- **Follow the incentives.** [Generic drug economics](biomedical-impact/als-generic-economics.md) and [pharmaceutical returns](biomedical-impact/medical-ml/selection/economics.md) examine who can recover the cost of a trial. The [open clinical evidence pilot](biomedical-impact/public-validation/README.md) proposes public funding for independent tests, including publication of negative findings. It remains a proposal. See the [Mistral and Qwen review](biomedical-impact/public-validation/review.md) for limitations of model-assisted analysis.
 
-[Medical AI expert selection](biomedical-impact/medical-ml/selection/README.md) traces workshop and committee roles. [Pharmaceutical returns](biomedical-impact/medical-ml/selection/economics.md) compares ALS, colchicine and generic competition.
+### Expert selection
 
-[Where ALS research loses time](biomedical-impact/translation-source-review.md) checks eligibility, program timing and evidence of compute access.
+**Access, technical qualifications and funding are different questions.** The [hearing study](public-policy/community-pilot/matched/briefings/hearings/README.md) identified 622 witness listings at 160 congressional AI hearings. The [publication recheck](public-policy/community-pilot/matched/briefings/hearings/qualifications/recheck/README.md) found one named EA Funds grantee among 50 identified ML researchers. Three of the 50 appeared for institutions meeting the earlier grant test. One person appears in both groups. Those counts cannot establish personal identification with effective altruism or overrepresentation.
 
-[ALS discovery projects](biomedical-impact/discovery-traces/README.md) follows 20 award teams and 12 case histories from funding to enrollment. See also [biomedical machine learning in China](biomedical-impact/discovery-traces/china-teams.md).
+- **Congress.** Follow [staff education, briefings and bill drafting](public-policy/community-pilot/matched/briefings/README.md), [fellowships and witness selection](public-policy/community-pilot/matched/briefings/selection/README.md), the [original qualifications screen](public-policy/community-pilot/matched/briefings/hearings/qualifications/README.md) and [all 622 reviewed listings](public-policy/community-pilot/matched/briefings/hearings/qualifications/recheck/review.csv).
+- **Medicine.** Commercial organizations held 14 of 20 substantive presenter slots in [two medical AI workshops](biomedical-impact/medical-ml/README.md). The [FDA selection review](biomedical-impact/medical-ml/selection/README.md) separates planning and moderation from voting authority. The records did not establish who was proposed and declined.
+- **Policy.** Track [federal proposals](legislation/federal-120th-congress.md), [state compute limits](legislation/state-compute-caps.md) and [METR and third-party evaluations](evaluations/metr-and-audits.md).
 
-[Public financing for open clinical evidence](biomedical-impact/public-validation/README.md) covers the ALS pilot proposal and a [local Qwen and Mistral review](biomedical-impact/public-validation/review.md).
+### Political funding
 
-[Where US ALS research slows down](biomedical-impact/us-als-research-delays.md) examines congressional funding, clinical trial startup, reimbursement and the reported reasons for stopping studies.
+**Follow each transfer separately.** A token donation, proceeds from a business, an intermediary grant and campaign spending can involve different people and legal entities. The reports identify where the public trail ends.
 
-| Policy and infrastructure | What to follow |
+| Question | Evidence |
 | --- | --- |
-| [Federal legislation](legislation/federal-120th-congress.md) | Hearings, bill text and agency actions |
-| [State compute limits](legislation/state-compute-caps.md) | California proposals and research exemptions |
-| [METR and independent audits](evaluations/metr-and-audits.md) | Measurement limits and disclosures |
-| [Communications investment](communications-infrastructure/infrastructure-investment-ledger.md) | Regulation, maintenance, outages and household access |
-| [Host community agreements](public-policy/community-benefit-agreements.md) | Enforceable conditions, payments and local outcomes |
-| [Nuclear power and data centers](energy-and-grid/nuclear-and-datacenters.md) | Licensing, delivered power and ratepayer impacts |
+| Who gave cryptocurrency, and whose wealth came from it? | [SHIB and campaign records](public-policy/community-pilot/matched/crypto/README.md) · [Funding ledger](public-policy/community-pilot/matched/crypto/origins/README.md) · [McCaleb, Tallinn, Delo and donor-advised funds](public-policy/community-pilot/matched/crypto/origins/wealth.md) · [Berkeley claims reviewed](public-policy/community-pilot/matched/crypto/origins/berkeley.md) |
+| Where did FTX-related funds go? | [MIRI, ControlAI and Horizon](public-policy/community-pilot/matched/donors/README.md) · [Effective Ventures and successor grants](public-policy/community-pilot/matched/effective-ventures/README.md) · [Settlement funding and the £274,451 balance](public-policy/community-pilot/matched/effective-ventures/settlement.md) |
+| Did funding shape legislation or enforcement? | [Lobbying and enforcement cases](public-policy/community-pilot/matched/influence.md) · [Lighthaven and federal campaign spending](public-policy/community-pilot/matched/finance/README.md) · [Reporting rules and reciprocal grants](public-policy/community-pilot/matched/reporting/README.md) |
+| What can California records establish? | [California and San Francisco disclosures](public-policy/community-pilot/matched/california/README.md) · [SB 53 correspondence and gaps](public-policy/community-pilot/matched/sb53/README.md). The [records requests](public-policy/community-pilot/matched/sb53/requests.md) remain drafts. |
 
-The original synthesis below preserves the December 2026 perspective. Treat its 2027 watchlist as questions for follow-up. Each tracker identifies the evidence reviewed and remaining gaps.
+### Infrastructure
+
+**The technology definition changes the result.** In the [19-community pilot](public-policy/community-pilot/README.md), substituting cable coverage for fiber can reverse the Ohio association. The [FCC data review](public-policy/community-pilot/fcc-bdc/README.md) separates the two. None of the four Ohio approval–denial pairings passed every matching criterion, so the evidence cannot isolate the effect of broadband availability on planning decisions.
+
+- **Local service.** Start with [telecom regulation and competition](communications-infrastructure/README.md), the [investment ledger](communications-infrastructure/infrastructure-investment-ledger.md), [subsidies](communications-infrastructure/broadband-subsidies-and-accountability.md), [outages](communications-infrastructure/outages-and-shared-dependencies.md) and [institutional trust](public-policy/infrastructure-trust.md).
+- **Local decisions.** Compare [approval and restriction votes](public-policy/community-pilot/approvals/README.md), [matched planning decisions](public-policy/community-pilot/matched/README.md) and [host community agreements](public-policy/community-benefit-agreements.md).
+- **Electricity and research.** Follow [nuclear power and data centers](energy-and-grid/nuclear-and-datacenters.md), [two power agreements](energy-and-grid/hyperscaler-power-agreements.md), [ratepayer costs](energy-and-grid/ratepayer-cost-allocation.md), [stranded assets](energy-and-grid/stranded-asset-risk.md) and [scientific compute access](public-policy/scientific-compute-access.md). A power agreement by itself cannot establish when an ALS team got computing time.
+
+<details>
+<summary>More background, methods and results tables</summary>
+
+- **Telecommunications** · [Regulatory history](communications-infrastructure/regulatory-history.md) · [Ownership and competition](communications-infrastructure/consolidation-and-competition.md) · [Copper retirement and power failures](communications-infrastructure/copper-retirement-and-resilience.md) · [Rural and urban disparities](communications-infrastructure/rural-and-urban-service-disparities.md)
+- **Community comparisons** · [Methods and sources](public-policy/community-pilot/methods.md) · [Initial results](public-policy/community-pilot/results.md) · [FCC recalculation](public-policy/community-pilot/fcc-bdc/results.md) · [Coverage by decision](public-policy/community-pilot/approvals/results.md) · [Why the matches failed](public-policy/community-pilot/matched/results.md)
+- **Advocacy funding** · [How the cryptocurrency and campaign records were checked](public-policy/community-pilot/matched/crypto/methods.md)
+
+</details>
+
+## Original overview
+
+The December 2026 synthesis below records the initial hypotheses and 2027 watchlist. Use the linked research above for subsequent checks, revised figures and open questions.
+
+<details>
+<summary>Read the original policy overview, legislative comparison and 2027 watchlist</summary>
+
+*Baseline snapshot: December 31, 2026*
+
+This repository tracks the collision between frontier AI governance, U.S. electrical grid and nuclear power politics, third-party model safety evaluations, and biomedical research timelines entering the 120th U.S. Congress in 2027.
 
 ## 1. Structural Fault Lines Entering 2027
 
@@ -127,3 +167,5 @@ Outside the dominant populist-moratorium and deregulatory-incumbent poles, two s
 2. **Mandatory Third-Party Audit Legislation (Q1–Q2 2027):** House Democratic leadership initiatives under Hakeem Jeffries and bipartisan Senate negotiations (Sens. Ted Cruz and Amy Klobuchar) on statutory pre-deployment testing versus R&D pauses ([Webull/Benzinga](https://www.webull.com/news/16123588839031808), [IAPP](https://iapp.org/news/a/ai-safeguards-debate-marches-on-for-us-policymakers-ai-developers)).
 3. **BAAJA Permitting Implementation & NRC Licensing Pace (2027):** Whether the December 2026 permitting law and federal nuclear directives translate into actual baseload construction or stall in litigation and local utility-rate backlash ([Columbia CGEP](https://www.energypolicy.columbia.edu/editors-pick-matthew-yglesias-on-abundance-and-the-politics-of-energy/), [Latitude Media](https://www.latitudemedia.com/news/open-circuit-was-the-permitting-bill-a-start-of-a-new-political-era/)).
 4. **Empirical Biomedical Translation vs. Compute Thresholds (2027):** Whether state or federal compute-cap proposals (such as California SB 27) exempt or throttle large biological and multimodal scientific models, alongside early-2027 readouts from Longitude Prize on ALS cohorts and clinical-stage AI-assisted drug candidates ([80,000 Hours](https://80000hours.org/podcast/episodes/nick-beckstead-california-ai-regulation/), [BioPharm International](https://www.biopharminternational.com/view/ai-based-drug-target-discoveries-for-als-could-win-10-million-in-prizes)).
+
+</details>

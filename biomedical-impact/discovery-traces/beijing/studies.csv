@@ -1,0 +1,8 @@
+id,organization_id,sponsor,collaborators,updated,status,count,count_type,sites_listed,results,source,sha256
+NCT04328675,FDongsheng-81873784,Peking University Third Hospital,,2020-04-28,UNKNOWN,4752,ESTIMATED,1,0,https://clinicaltrials.gov/api/v2/studies/NCT04328675,48271594a07cd279c389a8aa4f3ed058d179713be560a6360c549cf14e511eec
+NCT04524624,KY 2020-016-02,Beijing Tiantan Hospital,,2020-08-24,UNKNOWN,21689,ESTIMATED,1,0,https://clinicaltrials.gov/api/v2/studies/NCT04524624,5fa25cac622c86b1bdc1a9230d9d4c194eff45fb07b0bcb68563d2717c294624
+NCT06452888,2022YFC2504902,Beijing Tiantan Hospital,,2024-06-11,UNKNOWN,3540,ESTIMATED,0,0,https://clinicaltrials.gov/api/v2/studies/NCT06452888,bdf1dba23d19abccdd0608539d915990b59aa3cc1ae105656614a72ec5e3dd6f
+NCT05903690,HX-A-2023004,Beijing Tiantan Hospital,Ractigen Therapeutics.,2025-04-24,COMPLETED,6,ACTUAL,1,0,https://clinicaltrials.gov/api/v2/studies/NCT05903690,233442a1672cf9fbc5b748936fea3728dacc36669fd930f8296c9bce388035df
+NCT05923905,M2022300,Peking University Third Hospital,,2023-11-22,RECRUITING,64,ESTIMATED,1,0,https://clinicaltrials.gov/api/v2/studies/NCT05923905,dbede10ede1352d62d5d1066c6c316f016de95b14c3436ad7c640c8b5d4a2484
+NCT06645197,CTP-SNUG01-IIT-02,Peking University Third Hospital,"SineuGene Therapeutics Co., Ltd.",2024-10-16,NOT_YET_RECRUITING,7,ESTIMATED,5,0,https://clinicaltrials.gov/api/v2/studies/NCT06645197,e20868496fbbe694b7a2524ea87d10fd5507c2c74a01f21f0d3be1c7c67ad8e8
+NCT07169175,SNUG01-101,"SineuGene Therapeutics Co., Ltd.",,2025-09-11,NOT_YET_RECRUITING,21,ESTIMATED,4,0,https://clinicaltrials.gov/api/v2/studies/NCT07169175,05445aa630765328ce9efc1a53d9db0ec5b29d3990d3f4180d6abc249f0d39c0

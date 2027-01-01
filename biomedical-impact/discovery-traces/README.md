@@ -1,6 +1,6 @@
 # From an ALS discovery award to a patient enrolled
 
-31 December 2026 · [Original candidate ledger](../ai-drug-discovery-ledger.md) · [US and China study records](comparison.md) · [Biomedical ML teams in China](china-teams.md) · [Research timing](../translation-source-review.md)
+31 December 2026 · [Original candidate ledger](../ai-drug-discovery-ledger.md) · [US and China study records](comparison.md) · [Biomedical ML teams in China](china-teams.md) · [How two Beijing hospitals fund trials](beijing/README.md) · [Research timing](../translation-source-review.md)
 
 **The clearest gap in the public record comes between the announcement of resources and evidence of their use.** We can name all 20 first-round Longitude teams and their announced awards. Three team or university reports explicitly describe access to data. We found no team-level record of prize-funded compute consumed, waiting time or a delayed ALS study attributable to compute scarcity. The absence of those records leaves that question open.
 
