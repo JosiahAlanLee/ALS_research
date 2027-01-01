@@ -1,9 +1,12 @@
 """Reconcile the hand-coded witness evidence with the frozen congressional roster."""
 import csv
+import sys
 from pathlib import Path
 from collections import Counter, defaultdict
 
 here = Path(__file__).resolve().parent
+sys.path.insert(0, str(here / "recheck"))
+from screen import normalize  # noqa: E402
 
 
 def read(name):
@@ -22,6 +25,7 @@ rows = read("classification.csv")
 assert len(rows) == len(roster) == 622 and len(hearings) == 160
 narrow = {}
 profiles = {}
+by_person_tech = {}
 events = set()
 for i, (r, orig) in enumerate(zip(rows, roster, strict=True), 1):
     h, name = r["hearing"], r["name"]
@@ -30,6 +34,9 @@ for i, (r, orig) in enumerate(zip(rows, roster, strict=True), 1):
     assert r["date"] == hearings[h]["date"] and r["roster_url"] == hearings[h]["roster_url"], i
     assert r["professional_setting"] and r["policy_or_advocacy_context"], i
     assert r["technical_evidence"] in {"ml", "technical", "stem", "unknown"}, i
+    person_key = normalize(name)
+    assert person_key, i
+    assert by_person_tech.setdefault(person_key, r["technical_evidence"]) == r["technical_evidence"], (i, name)
     if r["technical_evidence"] != "unknown":
         assert r["career_source"].startswith("https://"), i
     if r["publication_evidence"] != "unverified":
@@ -48,8 +55,8 @@ assert (len(events), len(records), len(narrow)) == (15, 18, 17)
 assert Counter(narrow.values()) == {"ml": 6, "technical": 3, "stem": 1, "unknown": 7}
 assert {int(k) for k, v in narrow.items() if v == "ml"} == {27, 111, 240, 420, 614, 616}
 assert len(profiles) == 40 and sum(bool(r["profile_id"]) for r in rows) == 54
-assert sum(r["technical_evidence"] != "unknown" for r in rows) == 149
-assert sum(r["publication_evidence"] != "unverified" for r in rows) == 147
+assert sum(r["technical_evidence"] != "unknown" for r in rows) == 151
+assert sum(r["publication_evidence"] != "unverified" for r in rows) == 148
 assert sum(bool(r["selected_work"]) for r in rows) == 86
 ties = read("connections.csv")
 for event in ties:

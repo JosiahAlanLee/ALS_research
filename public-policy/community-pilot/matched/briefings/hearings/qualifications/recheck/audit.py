@@ -3,6 +3,7 @@ from collections import Counter
 from pathlib import Path
 import csv
 import sys
+from screen import normalize
 
 here = Path(__file__).resolve().parent
 core = {"methods", "applied", "evaluation"}
@@ -16,6 +17,10 @@ def read(filename):
 
 base = read("../classification.csv")
 assert len(base) == 622
+assert normalize("Ms. Krutika Kuppalli M.D.") == ("krutika", "kuppalli")
+assert normalize("Matthew F. McKnight MPP, MBA") == ("matthew", "mcknight")
+assert normalize("Tengyu Ma") == ("tengyu", "ma")
+assert all(len(normalize(r["name"])[1]) > 1 for r in base)
 evidence = {}
 for r in read("evidence.csv"):
     group = r["listings"].split(",")
@@ -62,13 +67,13 @@ if sys.argv[1:] == ["--write"]:
         w.writerows(rows)
 assert rows == read("review.csv")
 old = [r for r in rows if r["technical_evidence"] == "unknown"]
-assert len(old) == 473
+assert len(old) == 471
 assert len(read("indexes.csv")) == 71
 assert sum(int(r["records_parsed"]) for r in read("indexes.csv")) == 177507
 assert sum(r["kind"] == "unknown" for r in old) == 376
 assert sum(int(r["research"]) for r in old) == 16
 assert len({r["evidence_group"] for r in old if r["research"]=="1"}) == 14
-assert sum(int(r["paper_matches"]) > 0 for r in old) == 41
+assert sum(int(r["paper_matches"]) > 0 for r in old) == 40
 assert sum(int(r["paper_matches"]) > 0 for r in rows) == 89
 print("Previously unresolved", Counter(r["kind"] for r in old))
 print("New research listings", sum(int(r["research"]) for r in old))

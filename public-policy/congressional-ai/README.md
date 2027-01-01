@@ -1,6 +1,6 @@
 # How did one view of AI risk reach Congress?
 
-1 January 2027 · [Research guide](../../README.md) · [Funding records](../community-pilot/matched/briefings/hearings/funding.csv) · [All comparisons](comparisons.csv) · [Nine written statements](testimony.csv)
+1 January 2027 · [Research guide](../../README.md) · [Funding records](../community-pilot/matched/briefings/hearings/funding.csv) · [All comparisons](comparisons.csv) · [50 institute groups](institutes.csv) · [Nine written statements](testimony.csv)
 
 In 2026, Bernie Sanders and Alexandria Ocasio-Cortez introduced bills to halt new data center construction. Among the reasons they offered were warnings about losing control of future AI systems. **How did that argument come to carry weight in a debate about electricity, jobs and construction?**
 
@@ -45,7 +45,21 @@ Read down one column. Each row includes the preceding row. The wider definitions
 
 **What is overrepresented?** Institute representatives hold 17.5% of all seats but account for 17 of 18 appearances linked by the second test. The match rate within institutes is about 5.4 times the rate across the full roster. Only one of the other 513 listings matched. This is strong concentration within the roster. The comparison partly reflects the search design, since the selected philanthropic grants target institutions of this kind. It gives no estimate of the odds of invitation for an equally qualified candidate or of how common a viewpoint is among ML researchers.
 
-**How much turns on the comparison group?** Including education and civic organizations yields 18/275 under the second test and 40/275 under the third. [Georgetown’s $55 million founding grant](https://www.georgetown.edu/news/largest-u-s-center-on-artificial-intelligence-policy-comes-to-georgetown/) links CSET to nine appearances at nine hearings. Removing those listings leaves 8/100 institute appearances under the second test and 27/100 under the third. Removing only the original Rogue AI hearing leaves 14/106 and 33/106. [Check all 32 combinations](comparisons.csv).
+**How much do repeat appearances matter?** The support test matched 17 of 109 institute appearances (15.6%). Counting each witness once by normalized name raises the estimate to 16 of 78 (20.5%). Counting each [institute group](institutes.csv) once gives 8 of 50 (16.0%). For example, one witness accounted for all six Abundance Institute appearances and another for all six R Street appearances. CSET had eight different names in nine appearances.
+
+The 622 appearances yield **526 normalized names**. The [screen](../community-pilot/matched/briefings/hearings/qualifications/recheck/screen.py) uses first and last names after removing honorifics and credentials. This estimates the number of people. It can merge namesakes and split variants such as Chris and Christopher Mohr, both listed as president of the same association (listings 176 and 247). The [audit](audit.py) assigns each institute appearance to one group by affiliation. Listing 20 combines the Foreign Policy Research Institute and German Marshall Fund in one group. The 50 groups therefore count roster affiliations, which can cover more than one legal entity.
+
+A name or group counts as matched if any of its appearances in that row met the test. Each appearance retains its own date. Only appearances after the relevant general-support award qualify for RAND (1 of 4 seats) and the Foundation for American Innovation (1 of 3 seats). These links alone cannot establish who drafted a bill or whether a donor paid for drafting.
+
+| Policy-institute comparison | Seats | Normalized names | Institute groups | Hearings featuring institutes |
+| --- | ---: | ---: | ---: | ---: |
+| Jaan Tallinn general support | 6/109 (5.5%) | 6/78 (7.7%) | 6/50 (12.0%) | 4/72 (5.6%) |
+| **Add Open Philanthropy or Good Ventures unit support** | **17/109 (15.6%)** | **16/78 (20.5%)** | **8/50 (16.0%)** | **15/72 (20.8%)** |
+| Include selected AI project or fellowship grants | 36/109 (33.0%) | 24/78 (30.8%) | 13/50 (26.0%) | 28/72 (38.9%) |
+| Unit support excluding CSET listings | 8/100 (8.0%) | 8/71 (11.3%) | 7/49 (14.3%) | 6/70 (8.6%) |
+| Unit support excluding Rogue AI hearing | 14/106 (13.2%) | 13/75 (17.3%) | 5/47 (10.6%) | 14/71 (19.7%) |
+
+**How much does the comparison group matter?** Americans for Responsible Innovation (listing 385, record `GA`) accounts for the only unit match outside the institutes. Including education and civic organizations gives 18/275 seats (17/221 names) under the second test and 40/275 seats (28/221 names) under the third. Excluding the nine CSET appearances linked to [Georgetown’s $55 million founding grant](https://www.georgetown.edu/news/largest-u-s-center-on-artificial-intelligence-policy-comes-to-georgetown/) cuts the institute seat share from 15.6% to 8.0%. The share of groups changes from 16.0% to 14.3%. Excluding the Rogue AI hearing removes three single-appearance Tallinn grantees, bringing the share of groups to 10.6%. [Check all 32 combinations](comparisons.csv).
 
 ## What did the witnesses say?
 
@@ -62,7 +76,7 @@ These two panels were chosen because of known links. We reviewed every written s
 
 ## Why the count of published researchers is smaller
 
-The [first screen](../community-pilot/matched/briefings/hearings/qualifications/README.md) left 473 appearances unresolved. The [second pass](../community-pilot/matched/briefings/hearings/qualifications/recheck/README.md) located more evidence for 97, including 16 additional qualifying appearances by 14 people. **376 remain unresolved.** That category records insufficient evidence about earlier work.
+The [first screen](../community-pilot/matched/briefings/hearings/qualifications/README.md) left 471 appearances unresolved. The [second pass](../community-pilot/matched/briefings/hearings/qualifications/recheck/README.md) located more evidence for 95, including 16 additional qualifying appearances by 14 people. **376 remain unresolved.** That category records insufficient evidence about earlier work.
 
 | Evidence of prior ML work | Appearances | Distinct people | Named EA Funds grantees | Represented-unit matches, people |
 | --- | ---: | ---: | ---: | ---: |
@@ -89,4 +103,4 @@ Neither item asks about a US construction moratorium, and opinions could change 
 
 For **ideas**, specify the propositions first, distinguish endorsement from quotation or disagreement, and have independent readers code testimony without funding labels. Compare the resulting shares with a contemporaneous sample of relevant researchers answering the same questions. For **selection**, seek nominations, invitations, declines and committee decisions, then compare candidates by topic and expertise. For **drafting**, compare dated drafts, comments and correspondence. A public hearing roster alone cannot supply those comparisons.
 
-Run `python3 -B public-policy/congressional-ai/audit.py` from the repository root. It checks the tables against the [reviewed listings](../community-pilot/matched/briefings/hearings/qualifications/recheck/review.csv), links all nine statements to their roster entries and sums the six grants. Use `--write` to regenerate the comparisons. The script cannot judge testimony or infer belief.
+Run `python3 -B public-policy/congressional-ai/audit.py` from the repository root. It checks the tables against the [reviewed listings](../community-pilot/matched/briefings/hearings/qualifications/recheck/review.csv), links all nine statements to their roster entries and sums the six grants. Use `--write` to regenerate both `comparisons.csv` and `institutes.csv`. In those files, people counts use normalized names and organization counts use the affiliation groups described above. The script cannot judge testimony or infer belief.

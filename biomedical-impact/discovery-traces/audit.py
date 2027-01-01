@@ -1,5 +1,6 @@
 """Offline audit of the discovery cohort and clinical evidence. Requires Python 3.10+."""
 import argparse
+import calendar
 import csv
 import json
 import re
@@ -9,6 +10,18 @@ from pathlib import Path
 from extract import STUDIES
 
 HERE = Path(__file__).resolve().parent
+
+
+def parse_registry_date(raw: str) -> tuple[date, date, bool]:
+    """Parse ClinicalTrials.gov YYYY-MM-DD or YYYY-MM dates into (earliest, latest, is_exact_day)."""
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", raw):
+        dt = date.fromisoformat(raw)
+        return dt, dt, True
+    if re.fullmatch(r"\d{4}-\d{2}", raw):
+        first = date.fromisoformat(raw + "-01")
+        _, last_day = calendar.monthrange(first.year, first.month)
+        return first, first.replace(day=last_day), False
+    raise ValueError(f"Unsupported ClinicalTrials.gov date format: {raw!r}")
 
 
 def read(filename):
@@ -22,6 +35,9 @@ def read(filename):
 
 
 def audit(snapshot=None):
+    assert parse_registry_date("2025-07") == (date(2025, 7, 1), date(2025, 7, 31), False)
+    assert parse_registry_date("2025-07-22") == (date(2025, 7, 22), date(2025, 7, 22), True)
+    assert parse_registry_date("2024-02")[1] == date(2024, 2, 29)
     cohort = read("longitude.csv")
     assert len(cohort) == len({r["team"] for r in cohort}) == 20
     assert [r["id"] for r in cohort] == [f"LP{i:02}" for i in range(1, 21)]
@@ -49,7 +65,12 @@ def audit(snapshot=None):
     assert len(studies) == len(STUDIES) == 9
     assert {r["nct"]:r["project"] for r in studies} == STUDIES
     for r in studies:
-        assert r["sponsor"] and r["first_post"] <= r["updated"] <= "2026-12-31"
+        parse_registry_date(r["start"])
+        post_dt, _, post_exact = parse_registry_date(r["first_post"])
+        upd_dt, _, upd_exact = parse_registry_date(r["updated"])
+        assert post_exact and upd_exact and post_dt <= upd_dt
+        # The optional registry comparison must also validate the frozen extract.
+        assert r["sponsor"] and upd_dt <= date(2026, 12, 31)
         assert r["start_type"] in ("ACTUAL","ESTIMATED")
         assert r["count_type"] in ("ACTUAL","ESTIMATED")
         assert int(r["count"]) > 0 and r["results"] == "0"
@@ -58,14 +79,23 @@ def audit(snapshot=None):
     actual = {r["nct"]: int(r["count"]) for r in studies if r["count_type"] == "ACTUAL"}
     assert actual == {"NCT06008249":88, "NCT05903690":6, "NCT06215755":54}
     assert {r["nct"] for r in studies if r["start_type"] == "ACTUAL"
-            and r["start"] < "2026-05-01" and r["locations"] == "China"} == {
+            and parse_registry_date(r["start"])[1] < date(2026, 5, 1)
+            and r["locations"] == "China"} == {
                 "NCT05923905","NCT05903690","NCT06556394"}
     print("Separate case histories", len(cases), "milestones", len(events))
     print("ClinicalTrials.gov", Counter(r["count_type"] for r in studies))
     for r in studies:
         if r["start_type"] == "ACTUAL":
-            lag = date.fromisoformat(r["first_post"]) - date.fromisoformat(r["start"])
-            print(r["nct"], "first posting minus reported start (days)", lag.days)
+            start_min, start_max, exact = parse_registry_date(r["start"])
+            post_dt, _, _ = parse_registry_date(r["first_post"])
+            if exact:
+                lag = (post_dt - start_min).days
+                print(r["nct"], "first posting minus reported start (days)", lag)
+            else:
+                min_lag = (post_dt - start_max).days
+                max_lag = (post_dt - start_min).days
+                print(r["nct"], "first posting minus reported start (month-precision days)",
+                      f"{min_lag}..{max_lag}")
     if snapshot:
         data = json.loads(snapshot.read_text(encoding="utf-8"))
         base = data["records"]

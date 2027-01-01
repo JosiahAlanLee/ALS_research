@@ -26,7 +26,7 @@ listing,hearing,date,name,technical_evidence,kind,evidence_group,timing,research
 25,H109688,2019-06-26,Ms. Joy Buolamwini,ml,evaluation,25,prior,1,1,1,1,,
 26,H109688,2019-06-26,Ms. Meredith Whittaker,technical,technical,,other evidence,0,0,0,0,,
 27,H109697,2019-06-25,Dr. Ben Buchanan,ml,evaluation,"9,27",later,0,0,1,0,,GG
-28,H109697,2019-06-25,Mr. Alex Stamos,unknown,technical,"28,157",other evidence,0,0,0,0,,
+28,H109697,2019-06-25,Mr. Alex Stamos,technical,technical,"28,157",other evidence,0,0,0,0,,
 29,H109697,2019-06-25,Mr. Julian Sanchez,unknown,unknown,,unresolved,0,0,0,0,,
 30,H109735,2019-06-26,"Bonnie Buchanan, Ph.D.",unknown,unknown,,unresolved,0,0,0,0,,
 31,H109735,2019-06-26,"Douglas Merrill, Ph.D.",unknown,practice,31,later,0,0,1,0,,
@@ -430,7 +430,7 @@ listing,hearing,date,name,technical_evidence,kind,evidence_group,timing,research
 429,S20230516Altman,2023-05-16,Christina Montgomery,unknown,unknown,,unresolved,0,0,0,0,,
 430,S20230516Altman,2023-05-16,Gary Marcus,technical,technical,,other evidence,0,0,0,1,,
 431,S20230516Altman,2023-05-16,Sam Altman,unknown,unknown,,unresolved,0,0,0,0,,
-432,S20230516Ariga,2023-05-16,Daniel E. Ho,unknown,evaluation,"152,432",same year,0,0,1,13,,
+432,S20230516Ariga,2023-05-16,Daniel E. Ho,technical,evaluation,"152,432",same year,0,0,1,13,,
 433,S20230516Ariga,2023-05-16,Jacob Siegel,unknown,unknown,,unresolved,0,0,0,0,,
 434,S20230516Ariga,2023-05-16,Lynne E. Parker,unknown,technical,434,other evidence,0,0,0,0,,
 435,S20230516Ariga,2023-05-16,Ritchie Eppink,unknown,unknown,,unresolved,0,0,0,0,,
