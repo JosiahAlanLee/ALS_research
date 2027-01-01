@@ -6,6 +6,8 @@
 
 The strongest project evidence concerns Project Solve and Atlas Fellowship. The UK charity used **£1,541,183 of unrestricted resources** to cover their deficits when US balances were ringfenced. The UK settlement fund closed at zero in June 2025 with no transfers recorded in its row. The accounts separately document grants to successor organizations. None of the reviewed grant entries traces FTX money into Horizon, TechCongress, MIRI or ControlAI.
 
+See the [settlement follow-up](settlement.md) for donor evidence, the £274,451 closing adjustment and US cryptocurrency disclosures.
+
 ## 1. Reconcile the settlement once
 
 | Record | Amount | How to count it |
@@ -13,7 +15,7 @@ The strongest project evidence concerns Project Solve and Atlas Fellowship. The 
 | [EV US, year ended June 2023, Schedule D pp. 26–27](https://ev.org/wp-content/uploads/2024/07/2023_Form990_EVFUS.pdf#page=26) | $22,540,000 | One settlement liability. The same amount reduces net assets on p. 12 and appears in the expense reconciliation. |
 | [EV UK, FY2023, notes 7 and 20][uk23] | £3,340,021 | Expense and liability recognized at June 2023. EV UK describes a November 2023 agreement and a payment from ringfenced funds after year-end. |
 | [Debtors’ December 2023 disclosure, case 22-11068, docket 4862, PDF p. 40](https://entwistle-law.com/wp-content/uploads/2023/12/FTX-Bankr.-ECF-4862-12.16.23-Disclosure-Statement-for-Debtors-Joint-Ch-11-Plan-of-Reorganization-of-FTX-Trading-Ltd.-4861-00135484xAE895.pdf#page=40) | US $22.54m, UK $4.2m | Debtors’ rounded figures for those same resolutions. |
-| [EV’s joint statement](https://forum.effectivealtruism.org/posts/HjsfHwqasyQMWRzZN/ev-updates-ftx-settlement-and-the-future-of-ev) | $26,786,503 | Combined amount paid. Subtracting the US amount implies $4,246,503 for the UK share, consistent with rounding. This is a calculation, not a quoted wire amount. |
+| [EV’s joint statement](https://forum.effectivealtruism.org/posts/HjsfHwqasyQMWRzZN/ev-updates-ftx-settlement-and-the-future-of-ev) | $26,786,503 | Combined amount paid. The [UK regulator](https://www.gov.uk/government/publications/charity-inquiry-effective-ventures-foundation-uk/charity-inquiry-effective-ventures-foundation-uk) reports $4,246,503.16 returned by EV UK, which reconciles with the whole-dollar joint figure. |
 
 The US filing reconciles audited expenses of $89,048,685 to $65,830,720 on Form 990 by subtracting the settlement and $677,965 for donated services. Adding the liability to audited expenses would count it twice. The charities’ June reporting years differ from the settlement’s calendar 2022 receipt window.
 
