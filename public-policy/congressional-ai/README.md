@@ -14,7 +14,9 @@ Read §2(2)(E–F) of [S. 4214, introduced March 25](https://www.govinfo.gov/con
 
 The bills elevate particular expert judgments. Section 2(1)(I) attributes an extinction estimate to Geoffrey Hinton. A signatory list tells us who endorsed an appeal. Neither source surveys the ML field. The call for future scientific agreement about safety says little about the distribution of scientific opinion today.
 
-The chronology matters. The Senate text already contained those passages before the public announcement of a TechCongress placement in Ocasio-Cortez’s office in April. Both bills predate Sanders’s September briefing and the September 30 hearing below. These later events show continued exposure. They cannot explain the earlier text. The [office histories](../community-pilot/matched/briefings/README.md) also document Food & Water Watch’s participation and concerns over utility costs and surveillance. We have no record of who drafted these passages or what persuaded a particular member.
+**[Katherine Jin and the moratorium bills](katherine-jin/README.md).** Jin coauthored a December 2025 argument for a pause. TechCongress identifies her at January orientation and announced her assignment to Ocasio-Cortez’s office in April. The March Senate text falls between those dates. The public record leaves her office start date and any drafting role unresolved.
+
+Both bills predate Sanders’s September briefing and the September 30 hearing below. These later events show continued exposure. They cannot explain the earlier text. The [office histories](../community-pilot/matched/briefings/README.md) also document Food & Water Watch’s participation and concerns over utility costs and surveillance. We have no record of who drafted these passages or what persuaded a particular member.
 
 ## Who finances the work before a hearing?
 
