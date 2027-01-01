@@ -1,6 +1,6 @@
 # Who benefits from drug research rules, and who explains medical ML?
 
-31 December 2026 · [ALS generic economics](../als-generic-economics.md) · [Workshop roles](workshops.csv) · [Audit](audit.py) · [Congressional comparison](../../public-policy/community-pilot/matched/briefings/hearings/qualifications/recheck/README.md) · [Follow-up on selection and economic returns](selection/README.md)
+31 December 2026 · [ALS generic economics](../als-generic-economics.md) · [Workshop roles](workshops.csv) · [Audit](audit.py) · [Congressional comparison](../../public-policy/community-pilot/matched/briefings/hearings/qualifications/recheck/README.md) · [Follow-up on selection and economic returns](selection/README.md) · [Congressional research guide](../../public-policy/congressional-ai/README.md)
 
 **Commercial organizations held 14 of 20 substantive presenter slots across two public workshops on AI in drug development.** Their share falls to 16 of 42 when all named agenda roles are counted. These two events give us a way to test speaker selection across a larger sample. They cannot establish preferential invitations or a change over time.
 

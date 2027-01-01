@@ -1,6 +1,6 @@
 # Who gets a seat at congressional AI hearings?
 
-31 December 2026 · [Earlier study of staffing and selection](../selection/README.md) · [Hearings](hearings.csv) · [Witness listings](rosters.csv) · [Funding records](funding.csv) · [Matches](matches.csv) · [Selection evidence](cases.csv) · [Qualifications and public connections](qualifications/README.md)
+31 December 2026 · [Earlier study of staffing and selection](../selection/README.md) · [Hearings](hearings.csv) · [Witness listings](rosters.csv) · [Funding records](funding.csv) · [Matches](matches.csv) · [Selection evidence](cases.csv) · [Qualifications and public connections](qualifications/README.md) · [How the funding, testimony and bill text fit together](../../../../congressional-ai/README.md)
 
 **The clearest pattern is repeated access for one university policy center.** In 160 public hearings identified from 2016 through 2026, 15 included at least one person affiliated with a named unit that had previously received general or founding support from the selected funders. Those hearings account for 18 of 622 witness listings, representing 17 people. Georgetown’s Center for Security and Emerging Technology (CSET) accounts for nine of those listings in nine different hearings.
 

@@ -1,6 +1,6 @@
 # Who funded congressional AI policy work?
 
-31 December 2026 · [Congressional AI hearings, 2016–26](hearings/README.md) · [How Congress selects advisers, witnesses and staff](selection/README.md) · [Donor and FTX evidence](../donors/README.md) · [Campaign and cryptocurrency findings](../crypto/README.md) · [Filing checks](filings.csv) · [How to reproduce](#how-to-reproduce)
+31 December 2026 · [Congressional AI hearings, 2016–26](hearings/README.md) · [How Congress selects advisers, witnesses and staff](selection/README.md) · [Donor and FTX evidence](../donors/README.md) · [Campaign and cryptocurrency findings](../crypto/README.md) · [Filing checks](filings.csv) · [How to reproduce](#how-to-reproduce) · [Congressional research guide](../../../congressional-ai/README.md)
 
 The clearest evidence concerns **who provided staff, training and policy advice**. TechCongress pays fellows, Stanford sponsored a congressional AI course and Control AI US disclosed lobbying on the Sanders–Casar legislation. These are distinct activities. We found no invoice, restricted grant or authorship record identifying a private party that paid to write the US bills reviewed here. None of the records below establishes a personal or campaign payment to a lawmaker.
 

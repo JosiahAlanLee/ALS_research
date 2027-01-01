@@ -1,6 +1,6 @@
 # Which congressional AI witnesses had already published ML work?
 
-31 December 2026 · [Original classification](../README.md) · [All 622 appearances](review.csv) · [Individual evidence](evidence.csv) · [Screen](screen.csv) · [Index inventory](indexes.csv) · [Audit](audit.py)
+31 December 2026 · [Original classification](../README.md) · [All 622 appearances](review.csv) · [Individual evidence](evidence.csv) · [Screen](screen.csv) · [Index inventory](indexes.csv) · [Audit](audit.py) · [Where the author count fits in the wider congressional study](../../../../../../congressional-ai/README.md)
 
 **One of 50 identified ML researchers was a named EA Funds grantee. Three of the 50 appeared for institutions that met the earlier funding test. One person met both tests.** These are observable financial relationships. Neither measures personal identification with effective altruism (EA). We have no representative comparison population or invitation records sufficient to estimate overrepresentation.
 

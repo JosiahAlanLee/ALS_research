@@ -1,0 +1,33 @@
+sample,tier,matched_listings,listings,pct_listings,matched_hearings,hearings,pct_hearings
+all,Tallinn,6,622,1.0,4,160,2.5
+all,unit,18,622,2.9,15,160,9.4
+all,project,40,622,6.4,31,160,19.4
+all,widest,51,622,8.2,40,160,25.0
+institute,Tallinn,6,109,5.5,4,72,5.6
+institute,unit,17,109,15.6,15,72,20.8
+institute,project,36,109,33.0,28,72,38.9
+institute,widest,36,109,33.0,28,72,38.9
+other settings,Tallinn,0,513,0.0,0,158,0.0
+other settings,unit,1,513,0.2,1,158,0.6
+other settings,project,4,513,0.8,4,158,2.5
+other settings,widest,15,513,2.9,14,158,8.9
+institute plus education and civic,Tallinn,6,275,2.2,4,132,3.0
+institute plus education and civic,unit,18,275,6.5,15,132,11.4
+institute plus education and civic,project,40,275,14.5,31,132,23.5
+institute plus education and civic,widest,40,275,14.5,31,132,23.5
+institute without CSET listings,Tallinn,6,100,6.0,4,70,5.7
+institute without CSET listings,unit,8,100,8.0,6,70,8.6
+institute without CSET listings,project,27,100,27.0,23,70,32.9
+institute without CSET listings,widest,27,100,27.0,23,70,32.9
+institute excluding Rogue AI hearing,Tallinn,3,106,2.8,3,71,4.2
+institute excluding Rogue AI hearing,unit,14,106,13.2,14,71,19.7
+institute excluding Rogue AI hearing,project,33,106,31.1,27,71,38.0
+institute excluding Rogue AI hearing,widest,33,106,31.1,27,71,38.0
+Rogue AI,Tallinn,3,5,60.0,1,1,100.0
+Rogue AI,unit,3,5,60.0,1,1,100.0
+Rogue AI,project,3,5,60.0,1,1,100.0
+Rogue AI,widest,3,5,60.0,1,1,100.0
+all excluding Rogue AI hearing,Tallinn,3,617,0.5,3,159,1.9
+all excluding Rogue AI hearing,unit,15,617,2.4,14,159,8.8
+all excluding Rogue AI hearing,project,37,617,6.0,30,159,18.9
+all excluding Rogue AI hearing,widest,48,617,7.8,39,159,24.5
