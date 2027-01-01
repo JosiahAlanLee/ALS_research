@@ -1,6 +1,6 @@
 # Who backed AI safety legislators, and what did regulators do?
 
-31 December 2026 · [Reporting rules and reciprocal grants](../reporting/README.md) · [Wider study](../influence.md) · Federal reports through 23 November 2026
+31 December 2026 · [Reporting rules and reciprocal grants](../reporting/README.md) · [Wider study](../influence.md) · Federal reports through 23 November 2026 · [Crypto gifts and campaign spending](../crypto/README.md)
 
 **Four federal committees reported $27.75 million in cash from Public First Action.** Two backed congressional bids by sponsors of state AI laws. The evidence supports a network of donors discussing candidates and committees concentrating spending on particular races. It leaves two important links unproven. Did the operator of Lighthaven direct spending? Did a regulator change a decision because of it?
 
