@@ -1,6 +1,6 @@
 # Who would pay to test a generic drug for ALS?
 
-December 31, 2026 · [Candidate ledger](ai-drug-discovery-ledger.md) · [US study delays](us-als-research-delays.md) · [Economic scenarios](generic-scenarios.csv)
+December 31, 2026 · [Candidate ledger](ai-drug-discovery-ledger.md) · [US study delays](us-als-research-delays.md) · [Economic scenarios](generic-scenarios.csv) · [Medical ML and expert selection](medical-ml/README.md)
 
 **A funder can buy an answer to a clinical question even when no manufacturer can recover the cost from sales.** For the two AI-ranked generics in this ledger, the immediate decision is whether to fund independent validation. We found no human ALS efficacy evidence for either in the reviewed sources, no verified sponsor refusal on financial grounds and no basis for recommending either treatment.
 

@@ -1,6 +1,6 @@
 # Who testified about AI, and what was their expertise?
 
-31 December 2026 · [Hearing study](../README.md) · [Classification of every listing](classification.csv) · [Selected public connections](connections.csv) · [Audit](audit.py)
+31 December 2026 · [Hearing study](../README.md) · [Classification of every listing](classification.csv) · [Selected public connections](connections.csv) · [Audit](audit.py) · [Recheck of all listings](recheck/README.md)
 
 **The strongest evidence of concentration is on individual panels.** The [September 2026 Senate hearing on rogue AI](https://www.hsgac.senate.gov/subcommittees/dmdcc/hearings/rogue-ai-securing-the-homeland-against-ai-agent-attacks/) had five witnesses. Three represented organizations with prior general or founding support in the [funding ledger](../funding.csv). Two of those three also appear by name in [EA Funds’ grant disclosures](https://funds.effectivealtruism.org/payouts/april-2023-long-term-future-fund-grant-recommendations). Across all 160 public hearings in the study, the organizational screen matched **18 of 622 listings** in 15 hearings. Those 18 listings involve 17 people. An organization receiving a grant is a different observation from a person receiving one.
 
