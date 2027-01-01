@@ -1,6 +1,6 @@
 # California and San Francisco disclosure checks
 
-31 December 2026 · [Federal reconciliation](../finance/README.md) · [Related-party baseline](../reporting/README.md)
+31 December 2026 · [Federal reconciliation](../finance/README.md) · [Related-party baseline](../reporting/README.md) · [SB 53 correspondence](../sb53/README.md)
 
 **We verified an onward funding route, a former fiscal sponsor receiving service fees, and an advocacy organization sharing staff with a related foundation.** These records do not demonstrate the same money returning to its original donor or a campaign payment determining an enforcement decision. The comparisons include advocacy groups and commercial AI labs. A research lead or shared issue does not imply Effective Altruism affiliation.
 
