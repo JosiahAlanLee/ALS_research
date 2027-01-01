@@ -1,0 +1,44 @@
+# Who captures the returns from pharmaceutical regulation?
+
+31 December 2026 · [Expert selection](README.md) · [Measured amounts](economics.csv) · [ALS generic scenarios](../../als-generic-economics.md)
+
+**Approval can generate sales for a sponsor and contingent returns for a research funder before the clinical uncertainty is settled.** Other rules let competitors use established evidence and can drive prices down. The tension for an AI-ranked generic is that the group paying to test it may capture very little of the benefit of a successful trial.
+
+The cases below were selected to investigate mechanisms. They do not estimate the proportion of all benefits accruing to any sector. Neither Relyvrio nor colchicine is presented here as AI-discovered. The separate question of who participated in medical AI policy is addressed in the [meeting study](README.md).
+
+## ALS and the difference between eligibility and money received
+
+1. **Research support and advocacy.** In [September 2021](https://www.als.org/stories-news/als-association-applauds-amylyxs-amx0035-announcement-urges-swift-fda-approval), the ALS Association urged approval of AMX0035 and disclosed provisions allowing recovery of up to 150% of its support, described as up to $3.3 million. Its [FAQ](https://www.als.org/sites/default/files/2022-06/AMX0035-FAQ.pdf#page=2) described reinvestment. The association subsequently [filed comments asking FDA to approve the treatment](https://www.als.org/sites/default/files/2022-08/The-ALS-Association-Public-comments-FDA-PCNS-Advisory-Commission-AMX0035_0.pdf). This is a documented institutional financial interest and a public advocacy role. The records do not establish the motivation for the recommendation.
+2. **Approval and protection.** FDA [lists Amylyx as sponsor](https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=588117), with orphan designation on 27 July 2017, approval of Relyvrio for adult ALS on 29 September 2022 and a listed exclusivity end date of 29 September 2029. That date describes the original protection. The later withdrawal matters more to availability.
+3. **Contingent returns.** In its [2023 10-K](https://www.sec.gov/Archives/edgar/data/1658551/000095017024018447/amlx-20231231.htm) under Royalty Payments, Amylyx reported 3% of project-related net sales and 3% of specified transaction proceeds under agreements with the ALS Association and ALS Finding a Cure Foundation. It recorded **$1.4 million in 2022 and $3.1 million in 2023**, with no further accrual remaining at year-end. The $4.5 million combined expense does not tell us the amount or timing of cash received by either charity. We cannot subtract a disclosed ceiling from total expense to infer a second recipient's receipts. The commercial agreements created the repayment rights, independently of FDA's decision.
+4. **Revenue and downside.** The [2024 10-K](https://www.sec.gov/Archives/edgar/data/1658551/000095017025031309/amlx-20241231.htm) reports net US and Canadian product revenue of $380.786 million in 2023 and $87.371 million in 2024, totaling $468.157 million over those two years. It also reports $118.7 million in 2024 inventory and purchase-commitment charges. Revenue spans two jurisdictions and omits expenses. We cannot estimate profit or the incremental value of US orphan protection from it.
+5. **Clinical outcome.** [FDA's withdrawal notice](https://www.govinfo.gov/content/pkg/FR-2025-08-29/html/2025-16646.htm) records that the randomized PHOENIX study missed its prespecified primary and secondary endpoints. After FDA requested a voluntary withdrawal application, Amylyx submitted one. FDA withdrew approval in August 2025. The nominal 2029 exclusivity date is poor evidence of actual years on sale.
+
+For a cash reconciliation, look for grant schedules, royalty statements, remittance dates, audited recipient disclosures and restrictions on reuse. To examine influence, compare contemporaneous disclosures, internal decision procedures, recusals and the evidence FDA cited. A public comment carries no voting right.
+
+## Colchicine and what happens when competition contracts
+
+Colchicine shows why legal categories matter. The displaced products were legacy unapproved formulations. Calling them approved generics would misstate what FDA did.
+
+- **Sponsor rights.** [FDA's regulatory history, page 32](https://www.accessdata.fda.gov/drugsatfda_docs/nda/2014/204820Orig1s000AdminCorres.pdf#page=32) records three years of protection for acute gout treatment and seven years for the separate orphan indication of familial Mediterranean fever. A [2010 enforcement notice](https://www.govinfo.gov/content/pkg/FR-2010-10-01/pdf/2010-24684.pdf#page=2) addressed competing unapproved oral single-ingredient products. The exclusivity periods ran on separate uses. The enforcement action was a distinct intervention.
+- **Clinical value.** A [randomized trial of 184 participants](https://pubmed.ncbi.nlm.nih.gov/20131255/) recorded a response at 24 hours without rescue treatment in 28/74 on the low dose, 17/52 on the high dose and 9/58 on placebo. Diarrhea was reported in 23.0% on low dose and 76.9% on high dose. The trial supplied useful safety information. It cannot show that concentrating supply was necessary to obtain that information.
+- **Commercial return.** [Takeda reported](https://www.takeda.com/en-us/newsroom/news-releases/2012/takeda-to-acquire-url-pharma/) Colcrys net sales above $430 million for 2011 in announcing its acquisition of URL Pharma. The transaction concerned the whole company. Sales and the acquisition price cannot be added to measure the benefit of regulation.
+- **Patient and payer costs.** A [claims study](https://pubmed.ncbi.nlm.nih.gov/37155179/) covered 2,723,327 gout patient-years over 2007–19. The [authors' results, page 11](https://escholarship.org/content/qt8zj110nr/qt8zj110nr.pdf#page=11) give mean prescription prices of $11.25 in 2009 and $190.49 in 2011. Mean out-of-pocket cost rose from $7.37 to $39.49. The ending values are **16.93 and 5.36 times** the starting values. These ratios use the reported dollar figures. Adjusted use fell by about 27% over the post-change period. The study lacks an untreated comparison group. Dose changes, alternative drugs and other time trends complicate causal interpretation.
+
+## When the rules work in the other direction
+
+In [FDA's analysis of 2015–17 first generic entries](https://www.fda.gov/media/133509/download#page=2), median generic prices measured using average manufacturer prices were 39% below pre-entry brand prices with one producer, 79% below with four, and more than 95% below with six or more. The association is consistent with substantial potential savings for purchasers. A manufacturer's price is different from a patient's bill. Market size and expected returns may also attract more producers.
+
+[FDA Project Renewal](https://www.fda.gov/about-fda/oncology-center-excellence/project-renewal-faq) offers another route. External teams review evidence and FDA independently evaluates the proposed update. The reference drug holder participates in the supplemental application and labeling negotiations. The [December 2022 capecitabine decision](https://www.fda.gov/drugs/cancer-approvals/fda-approves-updated-drug-labeling-including-new-indications-and-dosing-regimens-capecitabine) added and revised uses and dosing information. It shows how public coordination can help update an older product when studies already exist. Prospective trials for an untested ALS hypothesis would still need financing.
+
+## What to measure in the ALS ledger
+
+| Party | Observable benefit or burden | Missing comparison |
+| --- | --- | --- |
+| Sponsor | Protected use, product sales, inventory and trial risk | Net return compared with the same product without protection |
+| Research charity | Potential repayment for reinvestment, ability to advocate | Recipient-level cash, independent review and disclosure timing |
+| Generic supplier | Ability to sell an existing medicine after others gather evidence | Share of sales that accrues to the trial sponsor |
+| Patient and payer | Better evidence or access, exposure to price changes and uncertain benefit | Out-of-pocket spending, net payer costs and patient outcomes versus alternatives |
+| Public or academic trial group | Reusable knowledge, including a credible negative result | Cost of trial, access to participant-level data and rights to reuse |
+
+For an AI-ranked generic, record who owns the new evidence, who can file, who pays for validation, what happens to negative findings and whether competing suppliers can serve the same patients. Compare protected and unprotected programs at the same evidence stage and include stopped projects. An [open validation pilot](../../public-validation/README.md) can directly test whether public funding fills a gap left by weak private returns.

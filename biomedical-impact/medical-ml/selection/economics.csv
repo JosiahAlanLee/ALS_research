@@ -1,0 +1,12 @@
+id,case,year,measure,value,unit,scope,source
+c09,colchicine,2009,mean_rx_price,11.25,USD,claims sample,https://escholarship.org/content/qt8zj110nr/qt8zj110nr.pdf#page=11
+c11,colchicine,2011,mean_rx_price,190.49,USD,claims sample,https://escholarship.org/content/qt8zj110nr/qt8zj110nr.pdf#page=11
+o09,colchicine,2009,mean_patient_rx_cost,7.37,USD,claims sample,https://escholarship.org/content/qt8zj110nr/qt8zj110nr.pdf#page=11
+o11,colchicine,2011,mean_patient_rx_cost,39.49,USD,claims sample,https://escholarship.org/content/qt8zj110nr/qt8zj110nr.pdf#page=11
+url,colchicine,2011,net_sales_strict_lower_bound,430,USD_millions,Colcrys,https://www.takeda.com/en-us/newsroom/news-releases/2012/takeda-to-acquire-url-pharma/
+grant,AMX0035,2021,repayment_ceiling_as_reported,3.3,USD_millions,ALS Association only,https://www.als.org/stories-news/als-association-applauds-amylyxs-amx0035-announcement-urges-swift-fda-approval
+r22,AMX0035,2022,combined_royalty_expense,1.4,USD_millions,ALS Association and ALS Finding a Cure,https://www.sec.gov/Archives/edgar/data/1658551/000095017024018447/amlx-20231231.htm
+r23,AMX0035,2023,combined_royalty_expense,3.1,USD_millions,ALS Association and ALS Finding a Cure,https://www.sec.gov/Archives/edgar/data/1658551/000095017024018447/amlx-20231231.htm
+s23,AMX0035,2023,net_product_revenue,380.786,USD_millions,US and Canada,https://www.sec.gov/Archives/edgar/data/1658551/000095017025031309/amlx-20241231.htm
+s24,AMX0035,2024,net_product_revenue,87.371,USD_millions,US and Canada,https://www.sec.gov/Archives/edgar/data/1658551/000095017025031309/amlx-20241231.htm
+loss,AMX0035,2024,inventory_and_purchase_charges,118.7,USD_millions,Amylyx,https://www.sec.gov/Archives/edgar/data/1658551/000095017025031309/amlx-20241231.htm
