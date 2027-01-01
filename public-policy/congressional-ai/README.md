@@ -6,6 +6,8 @@ In 2026, Bernie Sanders and Alexandria Ocasio-Cortez introduced bills to halt ne
 
 There are three ways to investigate. Trace who pays for policy expertise. Check whose institutions repeatedly get a seat. Then read what witnesses and legislators actually say. These records show sustained access for organizations backed by donors associated with effective altruism (EA), pronounced concentration on some panels, and direct use of advocacy language in legislation. Each observation has a different unit of analysis. Counting only ML authors who personally received a grant leaves much of this history out.
 
+**Follow-up.** [Read the testimony comparison across all 160 hearings](views/README.md). It distinguishes central arguments, acknowledgments and reported views, with 597 screened listings and 25 missing.
+
 ## Start with the legislation
 
 Read §2(2)(E–F) of [S. 4214, introduced March 25](https://www.govinfo.gov/content/pkg/BILLS-119s4214is/xhtml/BILLS-119s4214is.html) and [H.R. 9442, introduced June 24](https://www.govinfo.gov/content/pkg/BILLS-119hr9442ih/xhtml/BILLS-119hr9442ih.html). Both draw on [two appeals published by the Future of Life Institute (FLI)](https://futureoflife.org/fli-open-letters/). One sought a temporary pause in advanced model training. The other sought a prohibition on developing superintelligence pending evidence of safety and public assent. Section 3 proposes a different intervention, a construction moratorium. These are introduced versions.
@@ -79,7 +81,7 @@ A policy can appeal to researchers’ safety concerns without commanding their s
 | Should safety research receive greater priority? | 70% favored greater priority among 1,329 responses to two versions of the question (§4.6, Figure 14). | Broad support for more safety research among respondents. |
 | Which pace of global AI progress over five years would make you most optimistic? | 4.8% much slower, 29.9% somewhat slower, 26.9% current speed, 22.8% somewhat faster and 15.6% much faster (§4.5, Table 3). | The distribution splits 34.7% slower, 26.9% unchanged and 38.4% faster. The question assumes all projects change pace equally. |
 
-[The methods and funding disclosures](https://arxiv.org/pdf/2401.02843#page=22) report 2,778 responses from 18,459 functioning addresses (15%). Participants answered different subsets. Table 3 gives percentages without an item count, so the full survey total cannot be used to infer vote counts. The authors identify **Open Philanthropy** as the funder (p. 24), also a donor in the congressional study. That overlap belongs in the comparison. It does not establish how respondents answered.
+[The methods and funding disclosures](https://arxiv.org/pdf/2401.02843#page=22) report 2,778 responses from 18,459 functioning addresses (15%). Participants answered different subsets. The [authors’ companion report](https://wiki.aiimpacts.org/ai_timelines/predictions_of_human-level_ai_timelines/ai_timeline_surveys/2023_expert_survey_on_progress_in_ai) gives 675 responses for the pace question. The authors identify **Open Philanthropy** as the funder (p. 24), also a donor in the congressional study. That overlap belongs in the comparison. It does not establish how respondents answered.
 
 Neither item asks about a US construction moratorium, and opinions could change between 2023 and 2026. Comparing the share favoring a slowdown with the share of witnesses linked to a funder would mix two different measures. These data explain why support for safety research cannot be treated as agreement on the pace of development.
 

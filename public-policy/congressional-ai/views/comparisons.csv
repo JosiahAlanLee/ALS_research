@@ -1,0 +1,13 @@
+group,roster,screened,unavailable,central,central_pct,explicit_including_central,explicit_pct,control_separate,central_floor_pct,central_ceiling_pct,explicit_floor_pct,explicit_ceiling_pct
+all,622,597,25,3,0.50,7,1.17,4,0.48,4.50,1.13,5.14
+published ML,61,59,2,2,3.39,5,8.47,1,3.28,6.56,8.20,11.48
+published ML excluding July 2023 panel,58,56,2,0,0.00,2,3.57,1,0.00,3.45,3.45,6.90
+other or unresolved,561,538,23,1,0.19,2,0.37,3,0.18,4.28,0.36,4.46
+institute,109,108,1,1,0.93,2,1.85,4,0.92,1.83,1.83,2.75
+unit support,18,17,1,0,0.00,0,0.00,4,0.00,5.56,0.00,5.56
+other seats on panels with a screened unit match,37,33,4,0,0.00,2,6.06,0,0.00,10.81,5.41,16.22
+no unit match,604,580,24,3,0.52,7,1.21,0,0.50,4.47,1.16,5.13
+2024,102,95,7,0,0.00,2,2.11,0,0.00,6.86,1.96,8.82
+House,399,383,16,1,0.26,2,0.52,0,0.25,4.26,0.50,4.51
+Senate,215,206,9,2,0.97,5,2.43,4,0.93,5.12,2.33,6.51
+Joint,8,8,0,0,0.00,0,0.00,0,0.00,0.00,0.00,0.00
