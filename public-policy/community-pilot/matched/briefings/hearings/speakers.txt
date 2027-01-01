@@ -1,0 +1,38 @@
+Alexandra Reeve Givens|Suresh Venkatasubramanian|Jason Matheny
+Jason Matheny|Shyam Sankar|Josh Lospinoso
+Taka Ariga|Ritchie Eppink|Lynne E. Parker|Daniel E. Ho|Jacob Siegel
+Sam Altman|Christina Montgomery|Gary Marcus
+Corey Salsberg|Rama G. Elluru|Laura Sheridan|Ryan Abbott|John Villasenor
+Geoffrey Cain|Alexandra Reeve Givens|Aleksander Madry|Jennifer DeStefano
+Jeff Harleston|Ben Brooks|Karla Ortiz|Matthew Sag|Dana Rao
+Stuart Russell|Yoshua Bengio|Dario Amodei
+David Turk|Anna B. Puglisi|Rick Stevens|Andrew Wheeler
+Victoria Espinel|Rob Strayer|Ramayya Krishnan|Sam Gregory
+Woodrow Hartzog|Bill Dally|Brad Smith
+Rayid Ghani|Fei-Fei Li|Devaki Raj|Will Roberts|Michael Shellenberger
+Benjamin Jensen|Jeffrey Ding|Yann LeCun
+Melissa Koide|Daniel S. Gorfine|Michael P. Wellman
+Steve Simon|Trevor Potter|Maya Wiley|Ari Cohn|Neil Chilson
+Josh Lannin|Mary Kate Morley Ryan|Tyrance Billingsley II|Brad Newman
+Daron Acemoglu|Margaret Hu|Shannon Valor
+Tom Inglesby|Kenneth D. Mandl|Christine J. Huberty|Keith Sale
+J. Mason Earles|Sanjeev Krishnan|Jose-Marie Griffiths|Jahmy Hindman|Todd J. Janzen
+Nathaniel Fick|Matthew Graviss
+Tom Romanoff|Steve Weisman|Tahir Ekin|Gary Schildhorn
+Beth Simone Noveck|Jennifer Pahlka|Beth Blauer
+Jeff Jarvis|Danielle Coffey|Curtis LeGeyt|Roger Lynch
+Karen L. Howard|Armando R. Aguilar|Rebecca Wexler
+Carla Hayden|Hugh Nathanial Halpern|Meroe Park
+Lisa Rice|Vanessa G. Perry|Nicholas Schmidt
+Peter Shen|Mark Sendak|Michelle M. Mello|Ziad Obermeyer|Katherine Baicker
+David Scanlan|Zohaib Ahmed|Ben Colman|Rijul Gupta
+Ryan Calo|Amba Kak|Udbhav Tiwari|Morgan Reed
+Helen Toner|William Saunders|David Evan Harris|Margaret Mitchell
+Karin Kimbrough|Alex Kotran|Kenneth Meyer|Denzel Wilson
+Hany Farid|Justin Brookman|Mounir Ibrahim|Dorota Mani
+Jen Gaudioso|Brian J. Miller|Adam Thierer|Ayanna Howard
+Sterling Thomas|Brian J. Miller|Neil Chilson|Andrew Cannarsa
+Andrew J. Lohn|Eric J. Horvitz|Andrew W. Moore
+Peter T. Highnam|Michael A. Brown|John N.T. Shanahan
+Cindy L. Bethel|Daniel Castro|Victoria Espinel|Dario Gil|Edward W. Felten
+Steve A. Chien|Eric Horvitz|Andrew W. Moore|Greg Brockman

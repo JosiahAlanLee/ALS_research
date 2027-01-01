@@ -1,0 +1,25 @@
+id,category,unit,known_by,funder,purpose,example_usd,source,pattern
+TFA,Tallinn,Foundation for American Innovation,2023-12-27,Jaan Tallinn,General support,189000,https://jaan.online/philanthropy/donations.csv,Foundation for American Innovation
+TR,Tallinn,RAND,2024-02-16,Jaan Tallinn,Unrestricted gift,1000000,https://jaan.online/philanthropy/donations.csv,\bRAND Corporation\b|^RAND\b
+TI,Tallinn,Institute for Security and Technology,2024-12-10,Jaan Tallinn,General support,400000,https://jaan.online/philanthropy/donations.csv,Institute for Security and Technology
+TM,Tallinn,METR,2024-12-06,Jaan Tallinn,General support,184000,https://jaan.online/philanthropy/donations.csv,\bMETR\b|Model Evaluation and Threat Research
+TA,Tallinn,Apollo Research,2024-12-17,Jaan Tallinn,General support for predecessor project,241000,https://jaan.online/philanthropy/donations.csv,Apollo Research
+TF,Tallinn,AI Futures Project,2024-12-19,Jaan Tallinn,Artificial Intelligence Forecasting for AI Futures Project,315000,https://jaan.online/philanthropy/donations.csv,AI Futures Project
+TC,project,CSIS,2023-01-26,Jaan Tallinn,AI Governance Project only,155000,https://jaan.online/philanthropy/donations.csv,\bCSIS\b|Center for Strategic (?:and|&) International Studies
+GG,program,CSET,2019-02-28,Open Philanthropy,Georgetown CSET launch,55000000,https://www.georgetown.edu/news/largest-u-s-center-on-artificial-intelligence-policy-comes-to-georgetown/,Center for Security (?:and|&) Emerging Tech|\bCSET\b
+GI,program,Institute for Progress,2023-03-31,Open Philanthropy,General support,9341660,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,Institute for Progress\b
+GA,program,Americans for Responsible Innovation,2024-08-31,Open Philanthropy,General support,3000000,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,Americans for Responsible Innovation
+GR,program,RAND,2023-06-30,Good Ventures Foundation,Four general support payments for fiscal year,26666667,https://projects.propublica.org/nonprofits/organizations/461008520/202441369349105564/full,\bRAND Corporation\b|^RAND\b
+GL,project,Foundation for American Innovation,2023-06-30,Open Philanthropy,AI safety policy advocacy,552500,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,Foundation for American Innovation
+GM,project,Mila,2023-05-31,Open Philanthropy,Workshop on human-level AI,50000,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,\bMila\b
+GC,project,CSIS,2020-09-30,Open Philanthropy,AI accident risk and technology competition,118307,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,\bCSIS\b|Center for Strategic (?:and|&) International Studies
+GW,project,Wilson Center,2018-07-31,Open Philanthropy,AI policy seminar series,400000,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,Wilson (?:International )?Center
+GN,project,CNAS,2020-10-31,Open Philanthropy,AI and security projects,116744,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,Center for a New American Security|\bCNAS\b
+GE,project,Electronic Frontier Foundation,2016-11-30,Open Philanthropy,AI scenarios and social impacts,199000,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,Electronic Frontier Foundation
+GP,project,RAND,2020-01-31,Open Philanthropy,State of AI assurance methods,30751,https://raw.githubusercontent.com/rufuspollock/open-philanthropy-grants/main/OpenPhilGrants.csv,\bRAND Corporation\b|^RAND\b
+GB,project,Brookings Institution,2023-06-30,Good Ventures Foundation,AI expert fellowships,92000,https://projects.propublica.org/nonprofits/organizations/461008520/202441369349105564/full,\bBrookings\b
+GD,project,Center for Democracy and Technology,2023-06-30,Good Ventures Foundation,AI risks fellowship,27472,https://projects.propublica.org/nonprofits/organizations/461008520/202441369349105564/full,Center for Democracy (?:and|&) Technology
+GS,project,Federation of American Scientists,2023-06-30,Good Ventures Foundation,AI and biosecurity fellowship line,204119,https://projects.propublica.org/nonprofits/organizations/461008520/202441369349105564/full,Federation of American Scientists
+O,historical,OpenAI,2017-12-31,Open Philanthropy,Historical nonprofit grant. Later legal entity may differ,30000000,https://coefficientgiving.org/research/our-progress-in-2017-and-plans-for-2018/,\bOpen ?AI\b
+A,equity,Anthropic,2021-05-28,Jaan Tallinn,Series A lead. Personal amount undisclosed,,https://www.anthropic.com/news/anthropic-raises-124-million-to-build-more-reliable-general-ai-systems,\bAnthropic\b
+B,equity,Anthropic,2022-04-29,Sam Bankman-Fried,Series B lead. Personal amount undisclosed,,https://www.anthropic.com/news/anthropic-raises-series-b-to-build-safe-reliable-ai,\bAnthropic\b
