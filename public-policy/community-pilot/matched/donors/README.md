@@ -1,6 +1,6 @@
 # MIRI, ControlAI and Horizon • testing the FTX funding hypothesis
 
-31 December 2026 · [Congressional work](../briefings/README.md) · [Crypto and campaign records](../crypto/README.md) · [IRS ledger](grants.csv) · [Verification](#verification)
+31 December 2026 · [Effective Ventures fund tracing](../effective-ventures/README.md) · [Congressional work](../briefings/README.md) · [Crypto and campaign records](../crypto/README.md) · [IRS ledger](grants.csv) · [Verification](#verification)
 
 **Alameda Research appears twice in MIRI’s own history, as a credited contributor and as a buyer of donated tokens.** FTX bankruptcy exhibits also contain a truncated name consistent with MIRI. These are three observations, potentially overlapping. None identifies the anonymous donor. For Horizon, two organizations mentioned in Future Fund grant recommendations have US namesakes that later funded Horizon. The missing evidence is a transfer linking the original funds to those later grants. ControlAI’s US arm discloses UK support, with no verified FTX source in the records reviewed.
 
