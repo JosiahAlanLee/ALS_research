@@ -1,0 +1,15 @@
+subject,vehicle,sponsor_or_intermediary,type,evidence,missing,source
+Jed McCaleb,Unnamed settlement account,Silicon Valley Community Foundation,DAF,Chris Larsen names SVCF for 2 billion XRP obligation,Account name and onward transactions,https://www.sfchronicle.com/business/article/Silicon-Valley-foundation-s-crypto-assets-14029709.php
+Jed McCaleb,Navigation Charitable Fund,Further Future Foundation was prior name,charity,Founding endowment acknowledged by recipient,No settlement token linkage,https://www.navigation.org/about
+Jed McCaleb,Astera Institute,Separate private foundation,foundation,Founder and contributing manager,No settlement token linkage,https://astera.org/team/jed-mccaleb/
+Navigation Charitable Fund,Unidentified account if any,Vanguard Charitable,grant_to_sponsor,2023-25 Schedule I cash grants in institutional.csv,Account name and ultimate grant recipients,https://www.vanguardcharitable.org/
+Jaan Tallinn,Tallinn Community Fund,Silicon Valley Community Foundation,personal_DAF,Donor identifies his own account as TCF,Underlying asset composition,https://jaan.online/philanthropy/donations.html
+Jaan Tallinn,FP-US,Founders Pledge,personal_DAF,Donor route code,Full account title and funding asset,https://jaan.online/philanthropy/donations.html
+Jaan Tallinn,FP-UK,Founders Pledge,personal_DAF,Donor route code,Full account title and funding asset,https://jaan.online/philanthropy/donations.html
+Jaan Tallinn,Survival and Flourishing Fund,Silicon Valley Community Foundation and additional unnamed DAFs,program_DAF,BERI handoff and SFF disclosures,Specific paying account for each grant,https://survivalandflourishing.fund/about
+Ben Delo,Unnamed fund,Unnamed UK charity provider,DAF,Confirmed by his lawyers as reported in March 2026,Provider and historical grants using that account,https://www.theguardian.com/politics/2026/mar/18/crypto-billionaire-ben-delo-westminster-political-base-the-sanctuary-hosting-anti-woke-rightwing-activists
+Ben Delo,Longview Philanthropy formerly Effective Giving UK,Adviser,adviser,Relationship acknowledged,No DAF sponsorship evidence,https://intelligence.org/2020/04/27/miris-largest-grant-to-date/
+Anonymous 2018 Canadian donor,RC Forward,Rethink Charity Forward,intermediary,Reports two gifts from a single crypto donor and referral only for AMF,Identity and whether an individual DAF was used,https://forum.effectivealtruism.org/posts/wYCfsJtycGNGMh5o4/rc-forward-canada-s-effective-giving-experiment-results-and
+Pine,Pineapple Fund,Undisclosed,initiative,First-person description of early bitcoin mining,Sponsor and legal form unverified,https://bitcoinmagazine.com/culture/meet-pine-bitcoin-philanthropist-who-set-85-million-pineapple-fund
+Anonymous 2021 MKR donor,Unknown,MIRI as recipient,unknown,MIRI confirms MKR receipt and liquidation,Donor identity and use of any DAF,https://intelligence.org/2021/05/13/two-major-donations/
+Contributor 2 FY2024,Unknown,EV US as recipient,unknown,Schedule B lists cryptocurrency gift,Identity and relationship to other donors,https://ev.org/wp-content/uploads/2025/06/2024_Form990_EVFUS.pdf#page=22

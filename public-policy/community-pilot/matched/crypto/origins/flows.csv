@@ -6,7 +6,7 @@ m17v,2017-12-27,Vitalik Buterin,,MIRI,receipt,ETH,1000,763970,,USD,tax_value,fou
 m17c,2017-12-10,Christian Calderon,,MIRI,receipt,BTC,26.2,367575,,USD,tax_value,unknown,,m17 m17b m17s,Bitcoin and donor confirmed by MIRI. Date and units matched by value.
 m17m,2017-12,Marius van Voorden,,MIRI,receipt,crypto_unspecified,,59251,,USD,recipient_value,investor_only,,m17 m17b,MIRI calls him an early bitcoin investor. Token for this gift unspecified.
 m17match,2017-12,Dan Smith and Tom Crowley and Martin Crowley,Matching Challenge,MIRI,match,crypto_unspecified,,300000,,USD,joint_match,unknown,,m17,One joint match. Do not split equally or add to matching credits.
-m18,2018,Anonymous Ethereum investor 2,Rethink Charity Forward,MIRI,receipt,unknown,,1020000,,USD,rounded,investor_only,,m18 mconf m21,Payment asset undisclosed. MIRI's retrospective and original announcements conflict about the earlier identity of the 2021 MKR donor.
+m18,2018,Anonymous Ethereum investor 2,Rethink Charity Forward,MIRI,receipt,unknown,,1020000,,USD,rounded,crypto_at_origin,,m18 mconf m21 rc2018,RC Forward reported a roughly CAD 1.3m crypto gift for MIRI. Likely the same gift. Final payment asset and cross-year identity remain unknown.
 m18eth,2018-11,64 qualifying gifts,WeTrust Spring,MIRI,campaign,ETH,147.751,,,,before_match,unknown,,mmatch,The combined dollar figure includes the match so it is omitted.
 m19,2019,Undisclosed,,MIRI,aggregate,crypto_unspecified,,233448,,USD,audit,unknown,,m20,Audit note D comparative year.
 m20,2020,Undisclosed,,MIRI,aggregate,crypto_unspecified,,15666,,USD,audit,unknown,,m20,Audit note D current year.
@@ -41,7 +41,7 @@ jed21b,2021 H2,Jed McCaleb,SFF,BERI for CHAI,recommendation,unknown,,250000,,USD
 sffman,2024,Jaan Tallinn,SFF via Manifold for Charity,Manifund,recommendation,unknown,,90000,,USD,round_value,holder_only,,sff24 tallinn,Excess of 60000 previously distributed is flagged in the table. Do not count as fresh cash.
 lightv,2023,Vitalik Buterin,,Lightcone Infrastructure,receipt,unknown,,1000000,,USD,recipient_value,founder_only,,light m17,Operating support acknowledged by recipient. No evidence identifying ETH or SHIB.
 lightj,2023,Jed McCaleb,,Lightcone Infrastructure,receipt,unknown,,1000000,,USD,recipient_value,founder_only,,light xrp,XRP holdings and sales documented separately. No link to specific gift.
-delo,2019 announcement,Ben Delo,Open Philanthropy,Longtermist grantmaking,plan,unknown,,5000000,,USD,approximate_annual,founder_only,,op,Initial scale of proposed co-funding. Do not multiply by years.
+delo,2019 announcement,Ben Delo,Open Philanthropy,Longtermist grantmaking,withdrawn_plan,unknown,,5000000,,USD,approximate_annual,founder_only,,op deloupdate,MIRI says this partnership did not proceed. No paid amount attributed to Delo here.
 coin,2023-12,GiveCrypto,Coinbase,GiveDirectly and Brink,announcement,unknown,,,,,unspecified,business_link,,wind,Remainder pledged to two recipients. No split inferred.
 hoursd,before 2020,Ben Delo,,"80,000 Hours",band,unknown,,400000,1000000,GBP,lifetime_band,founder_only,,hours op,Upper end 1000000. No direct transfer currency stated.
 hoursa,2018 and 2019,Alameda Research,,"80,000 Hours",band,unknown,,50000,100000,GBP,lifetime_band,business_link,,hours,Upper end 100000. No breakdown by year.

@@ -1,0 +1,17 @@
+sponsor_ein,recipient_ein,recipient,donor_usd,sponsor_cash_usd,comparison
+205205488,371795297,Founders Pledge,110000,110000,equal
+205205488,453100226,Center for Applied Rationality,2290000,2290000,equal
+205205488,471988398,Effective Ventures Foundation USA,230000,422311,different
+205205488,582565917,Machine Intelligence Research Institute,50000,50000,equal
+205205488,814820272,Berkeley Existential Risk Initiative,75000,1514060,different
+205205488,843896318,Rethink Priorities,75000,5118886,different
+205205488,883668801,Manifold for Charity,120000,120000,equal
+205205488,920861538,Lightcone Infrastructure,590000,590000,equal
+205205488,931591014,Palisade Research,80000,80000,equal
+371795297,471988398,Effective Ventures Foundation USA,510000,510000,equal
+371795297,582565917,Machine Intelligence Research Institute,45500,45500,equal
+371795297,814820272,Berkeley Existential Risk Initiative,162000,371000,different
+371795297,843896318,Rethink Priorities,74000,520000,different
+371795297,883668801,Manifold for Charity,30000,30000,equal
+371795297,931591014,Palisade Research,726000,726000,equal
+371795297,994320292,Artificial Intelligence Forecasting,315000,315000,equal
